@@ -1,0 +1,16 @@
+build/
+__pycache__/
+*.py[cod]
+*.exe
+*.dll
+*.qm
+*.pdb
+*.zip
+*.log
+*.txn
+*.tmp
+.env
+.venv/
+.vs/
+Thumbs.db
+Desktop.ini

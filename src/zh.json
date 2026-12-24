@@ -1,0 +1,1936 @@
+{
+  "launchpad": {
+    "AboutInfo": {
+      "%1.%n.activated.workstation": "%1（已激活 %n 台工作站）",
+      "%1.from.license.server": "%1（来自许可证服务器）",
+      "copyright.genymobile": "© Genymobile 版权所有",
+      "genymotion.uuid.%1": "Genymotion UUID：%1",
+      "license.type.%1": "许可证类型：%1",
+      "revision.%1": "修订版 %1",
+      "version.%1": "版本 %1"
+    },
+    "AboutPopup": {
+      "about.genymotion": "关于 Genymotion"
+    },
+    "AbstractOsImageListModel": {
+      "details.image.version": "镜像版本：",
+      "details.release.date": "发布日期：",
+      "details.source": "来源："
+    },
+    "AccountPage": {
+      "%1.from.license.server": "%1（来自许可证服务器）",
+      "account.page.title": "账号和许可证设置",
+      "button.connect": "连接",
+      "current.license.%1": "当前许可证：%1",
+      "edit": "编辑",
+      "expires.on.%1": "到期日期：%1",
+      "license.server.address.placeholder": "0.0.0.0",
+      "manage.your.license.%1": "前往 <a href=\"%1\">%1</a> 管理许可证",
+      "offline.days.%n": "%n 天",
+      "offline.license.of": "离线许可证有效期",
+      "purchase.your.license.on.%1": "前往 <a href=\"%1\">%1</a> 购买许可证",
+      "register.license": "注册",
+      "release": "释放",
+      "renew": "续订",
+      "request": "申请",
+      "settings.license.popup.release": "许可证将被释放，Genymotion 随后将退出。",
+      "settings.license.popup.release.title": "释放许可证",
+      "signed.as.%1": "当前登录账号：%1",
+      "signout": "退出登录",
+      "unavailable.with.license.server": "连接到许可证服务器时不可用",
+      "upgrade.button.label": "升级",
+      "upgrade.button.tooltip": "解锁全部功能",
+      "use.license.server": "我的公司使用企业服务器"
+    },
+    "AdbPage": {
+      "adb.page.cloud.subtitle": "云端",
+      "adb.page.general.subtitle": "常规",
+      "automatic.cloud.adb": "自动将云实例连接到 ADB",
+      "cancel": "取消",
+      "configure": "配置",
+      "confirm.configuration": "配置",
+      "gmsaas.adb.tunnel.configured": "已配置 gmsaas",
+      "gmsaas.adb.tunnel.not.configured": "未配置 gmsaas",
+      "gmsaas.configuration.bad.doctor.error": "gmsaas 配置有误（运行“gmsaas doctor”查看详情）",
+      "gmsaas.configuration.bad.sdk": "gmsaas 中指定的 Android SDK 缺少 adb",
+      "gmsaas.configuration.bad.version.error": "需要 gmsaas 1.15.0 或更高版本",
+      "gmsaas.configuration.generic.error": "配置 gmsaas 失败",
+      "gmsaas.configuration.message": "即将配置 Genymotion Desktop 以配合 gmsaas 使用。</b>\n        <ul>\n        <li>请在 gmsaas 中使用同一账号</li>\n        <li>Genymotion 将与 gmsaas 使用同一个 Android SDK</li>\n        </ul>",
+      "gmsaas.configuration.title": "配置 gmsaas 集成",
+      "gmsaas.path": "选择 gmsaas 的位置：",
+      "invalid.android.sdk.path": "此文件夹中没有 Android SDK",
+      "invalid.gmsaas.path": "此文件夹中没有 gmsaas",
+      "sdk.path": "选择 Android SDK 的位置：",
+      "title": "ADB 设置",
+      "use.embedded.adbtunnel": "使用内置 ADB 隧道（默认）",
+      "use.genymotion.adb": "使用 Genymotion Android Tools（默认）",
+      "use.gmsaas": "配置 Genymotion Desktop 以使用 gmsaas 连接云实例",
+      "use.gmsaas.adbtunnel": "使用 gmsaas 建立 ADB 隧道",
+      "use.sdk.adb": "使用自定义 Android SDK 工具",
+      "valid.android.sdk.path": "已检测到 Android SDK",
+      "valid.gmsaas.path": "已检测到 gmsaas"
+    },
+    "AuthController": {
+      "buy.license.action": "购买许可证",
+      "contact.support.action": "联系技术支持",
+      "contact.support.to.reset.activations": "请联系技术支持以重置工作站激活记录。",
+      "invalid.token": "Genymotion 无法验证您的许可证。请确保 Genymotion 能够访问我们的服务器，然后重启 Genymotion。",
+      "license.notification.title": "许可证问题",
+      "license.server.licenses.about.to.expire": "所有许可证即将到期，请联系管理员。",
+      "proxy.faq.action": "查看代理常见问题",
+      "proxy.faq.text": "如果您使用了代理，请参阅这份常见问题解答。",
+      "renew.license.action": "续订许可证",
+      "renew.your.license": "请续订许可证以继续使用 Genymotion。",
+      "token.about.to.expire": "Genymotion 的激活有效期即将结束。请确保 Genymotion 能够访问我们的服务器，然后重启 Genymotion。",
+      "token.error.notification.title": "激活问题",
+      "your.license.is.about.to.expire.in.%n.days": "您的许可证将在 %n 天后到期。",
+      "your.trial.license.is.about.to.expire.in.%n.days": "您的试用许可证将在 %n 天后到期。"
+    },
+    "AuthService": {
+      "activation.max.limit.reached": "已激活的工作站数量达到许可证允许的上限。",
+      "bad.credentials": "邮箱地址或密码错误",
+      "connection.refused": "连接被拒绝",
+      "content.access.denied": "访问被拒绝。",
+      "empty.credentials": "未提供凭据。",
+      "expired.cookie": "会话已过期。",
+      "feature.not.available.for.this.profile": "您的账号无法使用此功能。",
+      "genymotion.client.error": "Genymotion 客户端错误",
+      "genymotion.version.error": "当前版本的 Genymotion 与许可证服务器不兼容。请从 %1 下载并安装最新版 Genymotion。",
+      "host.not.found": "无法连接到服务器。",
+      "invalid.reply.from.server": "服务器返回的响应无效。",
+      "license.already.used": "此许可证密钥已被使用",
+      "license.does.not.exist": "此许可证密钥无效",
+      "license.expired": "您的许可证已过期。",
+      "license.not.registered": "您的 Genymotion 账号尚未注册任何许可证。",
+      "license.not.yet.valid": "您的许可证尚未到生效日期。",
+      "license.trial.already.activated.on.machine": "此计算机已使用过 Genymotion 试用许可证，无法再次激活试用许可证。",
+      "license.trial.already.used.account": "您的账号已注册过 Genymotion 试用许可证，无法再次注册试用许可证。",
+      "license.trial.already.used.machine": "此计算机已使用过 Genymotion 试用许可证，无法再次注册试用许可证。",
+      "network.error": "网络错误",
+      "no.license.server.provided": "未指定许可证服务器",
+      "no.more.token": "许可证数量已达上限，请联系管理员",
+      "no.offline.permission": "您无权申请离线许可证令牌。",
+      "not.connected": "连接 Genymotion 网站超时",
+      "not.implemented": "服务器不支持处理此请求所需的功能。",
+      "offline.token.forbidden": "许可证服务器未启用离线许可证，将续订当前许可证。如需了解详情，请联系管理员。",
+      "offline.token.invalid.duration": "申请的有效期过长。如需了解详情，请联系管理员。",
+      "proxy.authentication.required": "代理服务器要求进行身份验证",
+      "proxy.connection.refused": "代理服务器拒绝了连接",
+      "proxy.timeout.error": "连接代理服务器超时",
+      "server.error": "服务器在激活 Genymotion 时遇到问题。如果问题仍然存在，请联系 Genymotion 技术支持。",
+      "server.in.maintenance": "服务器暂时不可用",
+      "timeout.error": "超时错误",
+      "tnc.rejected": "已拒绝条款和条件（TNC）。",
+      "token.invalid": "您的许可证无效，请联系管理员",
+      "token.validity.empty": "Genymotion 无法验证您的许可证。请确保 Genymotion 能够访问我们的服务器，然后重启 Genymotion。",
+      "token.validity.error": "您的许可证无效，请联系管理员",
+      "too.many.requests": "尝试次数过多，请稍后重试",
+      "unable.to.generate.uuid": "获取许可证信息时出错。请联系 Genymotion 技术支持。",
+      "unable.to.login": "无法登录",
+      "unauthorized.domain": "此许可证服务器不接受您在 Genymotion 账号中使用的邮箱域名。",
+      "unknown.error": "未知错误。",
+      "unknown.onsite.user": "未知用户。"
+    },
+    "CloneDevicePopup": {
+      "clone": "克隆",
+      "clone.device.name": "新虚拟设备名称：",
+      "device.clone": "克隆此虚拟设备"
+    },
+    "CloneDeviceWorker": {
+      "check.device.null": "正在检查设备是否存在",
+      "check.device.stop": "正在检查设备状态",
+      "clone.done": "克隆成功",
+      "clone.inprogress": "正在克隆…"
+    },
+    "CloudInstanceListController": {
+      "cloud.authentication.failed": "身份验证失败",
+      "cloud.instance.not.found": "未找到实例",
+      "cloud.network.failed": "网络连接异常",
+      "cloud.not.allowed": "不允许执行此操作",
+      "cloud.recipe.not.found": "未找到设备模板",
+      "delete.recipe.failed": "无法删除设备模板",
+      "delete.recipe.invalid.request": "请求无效",
+      "save.instance.failed": "无法保存设备",
+      "save.instance.invalid.request": "无法使用这些参数保存设备",
+      "save.instance.not.online": "设备必须在线才能保存",
+      "start.instance.already.exists": "此实例名称已存在",
+      "start.instance.disposable.failure": "无法启动实例",
+      "start.instance.group.allocation.reached": "此组的实例数量已达配额上限",
+      "start.instance.invalid.license": "许可证无效，请联系技术支持",
+      "start.instance.license.expired": "许可证已过期",
+      "start.instance.no.slot.available": "可用资源不足，无法启动此实例",
+      "start.instance.too.many.running.instances": "正在运行的实例数量已达上限",
+      "stop.instance.disposable.failure": "无法停止实例",
+      "stop.instance.not.online.hint": "请等设备上线后再保存",
+      "stop.instance.not.owned.hint": "只有启动此设备的人才能保存它",
+      "stop.instance.save.as.not.allowed.hint": "只有此设备的所有者或其所在组织的成员才能将其另存为新设备",
+      "stop.instance.update.not.allowed.hint": "只有同时拥有此设备及其 Android 镜像的用户才能更新此设备"
+    },
+    "CloudInstanceListTab": {
+      "create.cloud.device.disabled.auth.tooltip": "请登录 SaaS 账号以创建云设备。",
+      "create.cloud.device.disabled.loading.tooltip": "云端 Android 镜像或硬件配置不可用。请检查网络连接和 SaaS 账号。",
+      "create.instance.tooltip": "创建云端虚拟实例",
+      "refresh.instances.tooltip.%1": "刷新云实例（%1）",
+      "refreshing": "正在获取实例…",
+      "unable.to.load.instances": "无法加载实例"
+    },
+    "CloudInstanceTable": {
+      "column.hwprofile": "硬件配置",
+      "column.os.version": "镜像",
+      "column.source": "来源",
+      "density.%1": "%1 DPI",
+      "device.autostopped": "已自动停止",
+      "device.booting": "正在启动系统…",
+      "device.creating": "正在创建…",
+      "device.delete": "删除",
+      "device.deleting": "正在删除…",
+      "device.dismissing": "正在忽略…",
+      "device.edit": "编辑",
+      "device.edit.own.only.tooltip": "仅适用于您自己的设备",
+      "device.error": "错误",
+      "device.error.tooltip": "意外停止",
+      "device.expired.tooltip": "订阅已过期，设备已停止",
+      "device.offline": "离线",
+      "device.online": "在线",
+      "device.recycled.tooltip": "已按超时设置停止",
+      "device.revoked.tooltip": "订阅已变更，设备已停止",
+      "device.saved": "已保存",
+      "device.saving": "正在保存…",
+      "device.starting": "正在启动…",
+      "device.stopping": "正在停止…",
+      "device.undefined": "未定义",
+      "instance.copy.uuid": "复制实例 UUID",
+      "instance.deleting.tooltip": "正在删除此设备",
+      "instance.dismiss": "忽略",
+      "instance.saving.tooltip": "正在保存此设备",
+      "instance.show": "显示实例",
+      "instance.start": "启动实例",
+      "instance.start.another": "启动另一个实例",
+      "instance.stop": "停止实例",
+      "instance.stopping.tooltip": "正在停止此设备",
+      "recipe.%1": "来自设备模板 %1",
+      "recipe.copy.uuid": "复制设备模板 UUID",
+      "recipe.delete.busy.tooltip": "此设备正忙。",
+      "recipe.delete.loading.tooltip": "正在刷新列表，请稍候。",
+      "recipe.delete.own.only.tooltip": "仅适用于您自己的设备",
+      "recipe.missing.hwprofile.osimage.tooltip": "缺少硬件配置和 Android 镜像，请编辑设备并设置这两项。",
+      "recipe.missing.hwprofile.tooltip": "缺少硬件配置，请编辑设备并选择硬件配置。",
+      "recipe.missing.osimage.tooltip": "缺少 Android 镜像，请编辑设备并选择镜像。",
+      "uuid.copied": "已复制！"
+    },
+    "CloudInstanceTablePlaceholder": {
+      "arm64.devices": "ARM64 设备",
+      "automated.social.media.posting": "自动发布社交媒体内容",
+      "automated.testing": "自动化测试",
+      "ci.cd.testing": "CI/CD 测试",
+      "collaboration": "团队协作",
+      "get.started": "开始使用",
+      "saas.placeholder.subtitle": "为需要更高性能和更大灵活性的团队提供云端 Android 模拟服务",
+      "saas.placeholder.title": "使用 Genymotion SaaS 扩大 Android 模拟规模",
+      "sign.up": "注册"
+    },
+    "CloudOsImageListModel": {
+      "details.updated.date": "更新日期："
+    },
+    "CloudOsImageListTab": {
+      "no.cloud.osimages": "没有可用的云端 Android 镜像",
+      "unable.to.load.cloud.osimages": "无法加载云端 Android 镜像"
+    },
+    "ConnectionIndicator": {
+      "connected": "实时更新：已连接",
+      "connecting": "实时更新：正在重新连接",
+      "disconnected": "实时更新：连接已断开，正在重新连接"
+    },
+    "DeleteCloudRecipePopup": {
+      "delete.cloud.recipe": "删除云设备",
+      "delete.cloud.recipe.hwprofile.in.use": "另有 %n 台设备使用此硬件配置。",
+      "delete.cloud.recipe.hwprofile.not.owned": "您不是此硬件配置的所有者。",
+      "delete.cloud.recipe.option.hwprofile": "同时删除关联的硬件配置",
+      "delete.cloud.recipe.option.osimage": "同时删除关联的 Android 镜像",
+      "delete.cloud.recipe.osimage.in.use": "另有 %n 台设备使用此 Android 镜像。",
+      "delete.cloud.recipe.osimage.not.owned": "您不是此 Android 镜像的所有者。",
+      "delete.cloud.recipe.related.resources": "删除关联资源",
+      "delete.cloud.recipe.shared.with.organizations": "此设备已与 %n 个组织共享，删除后这些组织将无法再访问它。",
+      "delete.cloud.recipe.shared.with.users": "此设备已与 %n 位用户共享，删除后这些用户将无法再访问它。",
+      "delete.cloud.recipe.text.%1": "确定要永久删除云设备“<b>%1</b>”吗？",
+      "internal.error": "操作失败（详见日志）"
+    },
+    "DeviceListController": {
+      "add.cant.configure.network": "配置网络时出错",
+      "add.cant.create.disk": "无法为虚拟终端创建磁盘",
+      "add.cant.create.sharedfolder": "无法为虚拟终端创建共享文件夹",
+      "add.cant.import.ova": "创建虚拟终端时出错",
+      "add.cant.set.properties": "无法设置属性",
+      "clone.device.already.exist": "已存在同名虚拟设备",
+      "clone.device.null": "未找到设备",
+      "clone.device.running": "克隆前请先停止虚拟设备",
+      "clone.disk.full": "磁盘空间不足",
+      "clone.error": "克隆失败（详见 Genymotion 日志）",
+      "delete.virtual.device.failed": "删除虚拟设备失败",
+      "delete.virtual.device.running.error": "删除前请先停止虚拟设备",
+      "download.failed": "下载文件失败",
+      "download.file.corrupted": "下载的文件已损坏",
+      "edition.failed.to.set.properties": "编辑设备属性失败",
+      "edition.virtual.device.running.error": "编辑前请先停止虚拟设备",
+      "factory.reset.device.still.running": "重置前请先停止虚拟设备",
+      "factory.reset.no.backup": "未找到出厂备份",
+      "factory.reset.no.feature": "此虚拟设备已升级，无法恢复出厂设置。\n        请部署新的虚拟设备。",
+      "factory.reset.upgraded.device.cannot.be.reset": "此虚拟设备已升级，无法恢复出厂设置。\n        请部署新的虚拟设备。",
+      "update.create.backup.failed": "创建备份设备失败",
+      "update.delete.backup.failed": "移除临时备份设备失败",
+      "update.device.apk.failed": "未能刷入所有可归档的数据",
+      "update.device.clone.disk.failed": "克隆设备磁盘失败",
+      "update.device.clone.properties.failed": "克隆设备属性失败",
+      "update.device.creation.failed": "写入更新后的设备数据失败",
+      "update.device.not.found": "未找到设备",
+      "update.device.still.running": "设备仍在运行",
+      "update.template.invalid": "模板无效",
+      "update.template.not.found": "没有与此设备匹配的模板"
+    },
+    "DeviceListTab": {
+      "%n.devices": "%n 台设备"
+    },
+    "DeviceNotificationsController": {
+      "device.%1.added": "已安装设备“%1”。",
+      "device.%1.cloned": "已创建设备“%1”。",
+      "device.%1.updated": "已更新设备“%1”。",
+      "device.added": "设备已安装",
+      "device.cloned": "设备已克隆",
+      "device.updated": "设备已更新",
+      "start.button": "启动"
+    },
+    "DevicePage": {
+      "clipboard": "剪贴板",
+      "clipboard.info": "现在可在模拟器工具栏中为每台设备单独设置剪贴板共享，也可在运行时更改。此功能默认关闭。",
+      "screen.capture.folder": "屏幕截图文件夹",
+      "title": "设备设置"
+    },
+    "DeviceTable": {
+      "arch.unsupported.popup.title": "无法启动虚拟设备",
+      "cant.update.device.title": "无法更新设备",
+      "column.actions": "操作",
+      "column.density": "像素密度",
+      "column.name": "名称",
+      "column.os.version": "Android API",
+      "column.resolution": "分辨率",
+      "column.size.on.disk": "占用磁盘空间",
+      "column.status": "状态",
+      "column.type": "类型",
+      "continue.anyway": "仍要继续",
+      "delete.virtual.device": "删除虚拟设备",
+      "delete.virtual.device.text.%1": "确定要永久删除设备“<b>%1</b>”吗？",
+      "device.%1.can.be.updated": "虚拟设备 <b>%1</b> 有新版本可用。<br/><br/>请更新此虚拟设备或创建新的虚拟设备以使用新功能。",
+      "device.%1.is.busy": "设备 <b>%1</b> 正忙，无法执行此操作",
+      "device.%1.is.too.old": "虚拟设备 <b>%1</b> 与当前版本的 Genymotion 不兼容。<br/><br/>请更新虚拟设备后再继续。",
+      "device.booting": "正在启动",
+      "device.cold.boot": "冷启动",
+      "device.delete": "删除",
+      "device.duplicate": "创建副本",
+      "device.edit": "编辑",
+      "device.factoryreset": "恢复出厂设置",
+      "device.generate.log.archive": "生成日志",
+      "device.off": "已关机",
+      "device.on": "已开机",
+      "device.quick.boot": "快速启动",
+      "device.size.details.tooltip.%1.%2": "虚拟设备：%1<br>\n系统镜像：%2",
+      "device.stop": "停止",
+      "device.stopping": "正在停止…",
+      "device.unsupported.popup.title": "虚拟设备已停止支持",
+      "device.update.popup.title": "虚拟设备有可用更新",
+      "factory.reset.virtual.device": "将虚拟设备恢复出厂设置",
+      "factory.reset.virtual.device.success": "虚拟设备已成功恢复出厂设置。",
+      "feature.%1.not.allowed.by.license": "您的许可证不允许使用“%1”功能。",
+      "feature.%1.not.available.for.free": "个人版不提供“%1”功能。",
+      "genymotion.soft.older.%1": "虚拟设备 <b>%1</b> 的版本比您当前使用的 Genymotion 版本更新。",
+      "go.to.settings": "前往设置",
+      "internal.error": "操作失败（详见日志）",
+      "mandatory.device.update.popup.title": "需要更新虚拟设备",
+      "mandatory.software.update.popup.title": "需要更新 Genymotion",
+      "reset.virtual.device": "将虚拟设备恢复出厂设置",
+      "reset.virtual.device.text.%1": "确定要将虚拟设备“%1”恢复出厂设置吗？",
+      "settings.virtual.device": "虚拟设备配置",
+      "software.update.is.mandatory": "请下载并安装新版本以使用此虚拟设备。",
+      "software.update.is.optional": "建议下载并安装最新版本，以获取最新改进和修复。",
+      "software.update.popup.title": "Genymotion 有可用更新",
+      "turn.off.device.%1": "请先停止虚拟设备 <b>%1</b>，然后再继续",
+      "unavailable.feature.quick.boot.virtualbox": "VirtualBox 不支持快速启动。如需使用此功能，请切换到 QEMU 虚拟机监控程序。",
+      "unavailable.feature.quick.boot.windows": "Windows 暂不支持快速启动。",
+      "unavailable.feature.title": "功能不可用",
+      "unsupported.androidversion.%1.create.new": "<b>%1</b> 使用的 Android 版本已停止支持。<br><br>如需使用新功能，请创建新的虚拟设备。",
+      "unsupported.arch.for.device.%1.create.new": "此虚拟设备与您的 CPU 架构不兼容，请创建新的虚拟设备。",
+      "virtual.device.incompatible.%1": "虚拟设备 <b>%1</b> 与当前版本的 Genymotion 不兼容。"
+    },
+    "DownloadOsImageWorker": {
+      "%1MB / %2MB": "%1MB / %2MB",
+      "initialize.download": "正在初始化下载"
+    },
+    "EditDevicePopup": {
+      "confirm.add": "安装",
+      "confirm.edit": "确认",
+      "display.tab.title": "显示",
+      "hwProfile.tab.title": "硬件配置",
+      "hypervisor.tab.title": "虚拟机监控程序选项",
+      "internal.error": "操作失败（详见日志）",
+      "osimage.tab.title": "Android 镜像",
+      "summary.tab.title": "摘要",
+      "system.tab.title": "系统",
+      "title.add": "安装虚拟设备",
+      "title.edit": "编辑虚拟设备",
+      "tooltip.unavailable": "请更正高亮选项卡中的无效字段，再应用更改。"
+    },
+    "EditDisplayView": {
+      "%1 x %2 (%3)": "%1 × %2 (%3)",
+      "custom.display.warning": "请注意，使用自定义值可能会导致问题",
+      "dp": "dp",
+      "edit.device.advanced": "高级",
+      "edit.device.display.primary": "主屏幕",
+      "edit.device.display.secondary": "高级显示选项",
+      "edit.device.main.option": "选项",
+      "edit.device.window": "窗口样式",
+      "foldable.android.version.not.supported": "仅 Android 9 及以上版本支持折叠屏",
+      "folded.display.warning": "折叠后的分辨率不能高于主屏幕分辨率",
+      "fullscreen.not.compatible.tooltip": "全屏模式与多屏显示不兼容",
+      "multiscreen.android.version.not.supported": "仅 Android 9 及以上版本支持多屏显示",
+      "multiscreen.unauthorized.%1": "此功能需要付费许可证。<a href=\"%1\">点击此处购买</a>",
+      "nb.screen.warning.%n": "此 Android 版本最多支持 %n 个额外屏幕",
+      "opengl.es.api.level": "OpenGL ES 最高 API 版本",
+      "rounded.corners.android.version.not.supported": "Android 9 之前的版本不支持圆角",
+      "rounded.corners.padding.field": "圆角区域内容内边距",
+      "rounded.corners.radius.field": "圆角半径",
+      "screen.size.custom": "自定义",
+      "screen.size.predefined": "预设",
+      "secondary.display.%1": "屏幕 %1",
+      "secondary.display.folded": "折叠屏",
+      "secondary.display.multi": "多屏显示（实验性）",
+      "secondary.display.none": "普通",
+      "skin.doc.create.%1": "<a href=\"%1\">如何创建自定义皮肤？</a>",
+      "skin.not.compatible.tooltip": "皮肤与多屏显示不兼容",
+      "skin.path.warning.%1": "未找到皮肤“%1”",
+      "skin.radiobutton.tooltip": "在屏幕周围显示设备边框，模拟真实设备的外观",
+      "skin.resolution.warning": "皮肤与所选分辨率不兼容",
+      "skin.unauthorized.%1": "此功能需要付费许可证。<a href=\"%1\">点击此处购买</a>",
+      "startup.rotation": "启动时的旋转角度",
+      "warning.minimum.secondary.displays": "多屏设备至少需要一个外接屏幕",
+      "window.mode.fullscreen": "全屏",
+      "window.mode.skin": "带皮肤",
+      "window.mode.window": "窗口模式"
+    },
+    "EditHwProfileView": {
+      "recipe.missing.hwprofile.edit.message": "缺少硬件配置，请选择一个。"
+    },
+    "EditHypervisorView": {
+      "edit.device.enable.quickboot": "启用快速启动",
+      "edit.device.enable.quickboot.tooltip": "如果启动缓慢或不稳定，请关闭此选项",
+      "edit.device.network": "网络模式",
+      "edit.device.options": "虚拟机监控程序选项",
+      "network.bridge": "桥接",
+      "network.nat": "NAT（默认）",
+      "networking.bridge.tooltip": "桥接模式允许您从局域网连接到虚拟设备，<br>但需要 DHCP 服务器",
+      "unsupported.os": "不支持此操作系统"
+    },
+    "EditOsImageView": {
+      "android.version.unauthorized.%1": "此 Android 版本需要付费许可证。<a href=\"%1\">点击此处购买</a>",
+      "recipe.missing.osimage.edit.message": "缺少 Android 镜像，请选择一个。"
+    },
+    "EditSummaryView": {
+      "edit.summary.customized": "已自定义"
+    },
+    "EditSystemView": {
+      "%n.fields.invalid": "有 %n 个字段无效",
+      "MB": "MB",
+      "activate.virtual.keyboard": "使用虚拟键盘输入文本",
+      "edit.device.option": "输入选项",
+      "edit.device.system": "硬件",
+      "edit.device.system.cpu.ram.cloud.info": "CPU 和 RAM 可能受 Genymotion SaaS 套餐限制",
+      "edit.device.system.cpu.ram.local.info": "CPU 和 RAM 可能受实际硬件和模拟能力限制",
+      "edit.device.vmheapsize": "虚拟机堆大小",
+      "edit.device.vmheapsize.info": "Java 虚拟机（JVM）为每个应用分配的内存量。<br>\n                     该值越大，垃圾回收器运行的频率就越低。\n        ",
+      "feature.not.allowed": "在此 Android 版本上启用 root 权限需要付费许可证",
+      "feature.unsupported.android.version": "此 Android 版本始终以 root 模式运行",
+      "formfactor.automotive": "车载设备",
+      "formfactor.phone": "手机",
+      "formfactor.tablet": "平板电脑",
+      "formfactor.tv": "电视",
+      "formfactor.watch": "手表",
+      "memory": "内存大小",
+      "permissions": "权限",
+      "processors": "处理器数量",
+      "root.access.label": "root 权限",
+      "root.access.runtime.info": "可在模拟器运行时启用 root 权限。",
+      "root.access.supported.list.%1": "目前只有部分 <a href=\"%1\">Android 版本</a>支持此功能",
+      "root.access.tooltip": "向 adb、Shell 和应用授予 root 权限。<br/>部分应用可能会拒绝启动。<br/>",
+      "show.navigation.bar": "显示 Android 导航栏"
+    },
+    "FilterCompactView": {
+      "filter.reset.tooltip": "重置筛选条件",
+      "filters": "筛选"
+    },
+    "FilterPanel": {
+      "density.dpi": "像素密度",
+      "filter.reset.tooltip": "重置筛选条件",
+      "filters": "筛选",
+      "form.factor": "设备形态",
+      "no.results.found": "未找到结果，请尝试调整搜索条件或清除筛选条件",
+      "reset.filter": "重置筛选条件",
+      "size": "大小",
+      "source": "来源"
+    },
+    "FilterTagCloud": {
+      "tag.remove": "移除筛选条件"
+    },
+    "FolderSelector": {
+      "button.browse": "浏览",
+      "invalid.path": "此文件夹不存在",
+      "no.path": "请选择文件夹",
+      "valid.path": "此文件夹有效"
+    },
+    "Footer": {
+      "disk.space.label.%1": "已用磁盘空间总计：%1"
+    },
+    "FormatUtils": {
+      "%n.days.ago": "%n 天前",
+      "%n.hours": "%nh",
+      "%n.hours.ago": "%n 小时前",
+      "%n.minutes": "%nm",
+      "%n.minutes.ago": "%n 分钟前",
+      "%n.months.ago": "%n 个月前",
+      "%n.seconds": "%ns",
+      "%n.years.ago": "%n 年前",
+      "just.now": "刚刚",
+      "transfertRate.Kbps": "Kb/s",
+      "transfertRate.Mbps": "Mb/s"
+    },
+    "HeaderBar": {
+      "account.button.tooltip": "Genymotion 账号",
+      "logout": "退出登录",
+      "manage.account": "管理账号",
+      "upgrade.button.label": "升级到 Pro 版",
+      "upgrade.button.tooltip": "解锁全部功能"
+    },
+    "HwProfileListController": {
+      "type.foldable-phone": "折叠屏手机",
+      "type.multi-screen": "多屏显示",
+      "type.phone": "手机",
+      "type.tablet": "平板电脑"
+    },
+    "HwProfileListModel": {
+      "details.cpu": "CPU：",
+      "details.disksize": "磁盘大小：",
+      "details.folded.resolution": "折叠后分辨率：",
+      "details.memory": "内存：",
+      "details.multiscreen.%1": "屏幕 %1：",
+      "details.source": "来源：",
+      "source.you": "您"
+    },
+    "HwProfilesPage": {
+      "%n.hardware.profiles": "%n 个硬件配置",
+      "create.cloud.device": "创建云设备",
+      "create.local.device": "创建本地设备",
+      "refresh.hardware.profiles.tooltip.%1": "刷新硬件配置（%1）",
+      "refreshing": "正在获取硬件配置…",
+      "unable.to.load.hardware.profiles": "无法加载硬件配置"
+    },
+    "HwProfilesTable": {
+      "display": "显示",
+      "value.physicalscreensize.%1": "%1 英寸"
+    },
+    "HypervisorPage": {
+      "confirm.change.hypervisor.restart.%1": "切换到 %1 虚拟机监控程序需要重启 Genymotion，确定要切换吗？",
+      "confirm.restart": "确认并重启 Genymotion",
+      "hypervisor": "虚拟机监控程序",
+      "qemu.requires.%1": "QEMU 需要 Hyper-V 才能运行，请参阅<a href=\"%1\">常见问题解答</a>。",
+      "restart.title": "需要重启",
+      "selected.hypervisor": "所选虚拟机监控程序",
+      "switch.hypervisor.%1.%2": "切换到 %1 后，您需要创建新的虚拟设备。使用 %2 创建的设备将被隐藏并保留。<br/>您随时可以切换回 %2。",
+      "title": "虚拟机监控程序设置",
+      "virtual.devices": "虚拟设备",
+      "virtual.devices.folder": "虚拟设备文件夹（需要重启）"
+    },
+    "IntFieldErrorLabel": {
+      "value.out.of.range.%1.%2": "值必须介于 %1 和 %2 之间"
+    },
+    "IntegrityChecker": {
+      "checking.integrity": "正在检查文件完整性"
+    },
+    "InternalAddDeviceWorker": {
+      "creating.device": "正在创建设备",
+      "creating.factory.backup": "正在创建出厂备份",
+      "setting.properties": "正在设置属性"
+    },
+    "InternalUpdateDeviceWorker": {
+      "backup.device": "正在备份设备",
+      "initialize.update.process": "正在初始化更新",
+      "removing.backup": "正在清理残留备份",
+      "replacing.system.disk": "正在更新系统磁盘",
+      "update.device.complete": "更新完成！",
+      "updating.osimage": "正在更新系统数据",
+      "waiting.for.update.slot": "正在等待当前更新完成"
+    },
+    "LaunchpadApp": {
+      "ssl.error.text.%1": "域名 <b>%1</b> 出现 SSL 错误。是否继续并忽略此域名今后出现的所有 SSL 错误？",
+      "ssl.error.title": "SSL 错误"
+    },
+    "LicensePage": {
+      "%1.license.expires.on.%2": "%1 许可证 - 到期日期：%2",
+      "button.connect": "连接",
+      "button.register": "注册",
+      "enter.license.key.or.license.server.address": "请输入许可证密钥\n或许可证服务器地址",
+      "expires.on.%1": "到期日期：%1",
+      "license.expired.%1": "您的许可证已过期。<br/><a href=\"%1\">续订许可证</a>",
+      "license.key.placeholder": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+      "license.server.address.placeholder": "0.0.0.0",
+      "licenses.are.deprecated.%1.more.info.%2": "您的许可证需要迁移。请<a href=\"%1\">联系技术支持</a>。<a href=\"%2\">了解详情</a>。",
+      "replace.license.key": "更换许可证",
+      "signed.in.as.%1": "当前登录账号：%1",
+      "step.license": "许可证",
+      "use.current.license": "使用当前许可证",
+      "use.license.key": "使用我的许可证密钥",
+      "use.license.server": "我的公司使用企业服务器"
+    },
+    "LicenseServerController": {
+      "license.server.not.accessible": "无法连接到许可证服务器"
+    },
+    "LicensedCheckbox": {
+      "feature.license.required.%1": "此功能需要付费许可证。<a href=\"%1\">点击此处购买</a>"
+    },
+    "LicensesPopup": {
+      "copy": "复制",
+      "copy.full.license.to.clipboard": "将完整许可证复制到剪贴板",
+      "open.source.licenses": "许可证"
+    },
+    "Licensing": {
+      "personal.use": "个人使用"
+    },
+    "LocalDeviceListTab": {
+      "add.device.disabled.tooltip": "缺少资源，请刷新 Android 镜像列表和硬件配置列表。",
+      "add.device.tooltip.%1": "创建虚拟设备（%1）",
+      "no.device.installed": "尚未安装虚拟设备，请创建您的第一台虚拟设备。"
+    },
+    "LocalOsImageListTab": {
+      "unable.to.load.osimages": "无法加载 Android 镜像"
+    },
+    "LogCollector": {
+      "cant.generate.archive.in.this.directory": "无法在此目录中生成日志压缩包",
+      "gathering.crash.report": "正在获取崩溃报告…",
+      "gathering.general.logs": "正在获取应用日志…",
+      "gathering.logs.for.cloud.instances": "正在获取云实例日志…",
+      "gathering.logs.for.machines": "正在获取虚拟设备日志…",
+      "gathering.vm.engine.logs": "正在获取虚拟化引擎日志…",
+      "generating.archive": "正在生成日志压缩包…",
+      "preparing.temporary.folder": "正在准备临时文件夹…",
+      "retrieving.device.list": "正在获取虚拟设备列表…",
+      "running.command.%1": "正在运行命令：%1…"
+    },
+    "LogFolderDialog": {
+      "save.logs.archive.into": "将日志压缩包保存到…"
+    },
+    "LogGeneration": {
+      "logs.archives.%1.generated.here.%2": "已生成 <a href=\"%2\">%1</a>。"
+    },
+    "LogGenerationPopup": {
+      "log.generation.canceled": "已取消生成日志压缩包",
+      "log.generation.error": "生成日志压缩包失败",
+      "log.generation.popup.title": "生成日志"
+    },
+    "LoginPage": {
+      "create.account": "创建账号",
+      "enter.your.email": "请输入邮箱地址",
+      "enter.your.password": "请输入密码",
+      "legacy.api.dropped.%1.more.info.%2": "请<a href=\"%1\">升级 Genymotion Desktop</a> 后再继续使用。<a href=\"%2\">了解详情</a>。",
+      "step.login": "登录",
+      "view.proxy.options": "查看代理选项",
+      "welcome.to.genymotion": "欢迎使用 Genymotion"
+    },
+    "MessagePopup": {
+      "buy.online.action": "在线购买",
+      "cancel.action": "取消",
+      "clear.action": "清除",
+      "close.action": "关闭",
+      "continue.action": "继续",
+      "delete.action": "删除",
+      "download.action": "下载",
+      "release.action": "释放",
+      "reset.action": "重置",
+      "stop.action": "停止",
+      "update.action": "更新"
+    },
+    "MiscPage": {
+      "allow.statistics": "允许 Genymotion 收集使用情况统计数据",
+      "misc.page.title": "其他设置",
+      "statistics": "统计数据"
+    },
+    "ModelRoleUtils": {
+      "formfactor.automotive": "车载设备",
+      "formfactor.phone": "手机",
+      "formfactor.tablet": "平板电脑",
+      "formfactor.tv": "电视",
+      "formfactor.watch": "手表",
+      "source.shared": "已共享",
+      "source.user": "用户"
+    },
+    "NavigationSideBar": {
+      "aiagentskills.link.title": "AI 智能体技能",
+      "devices.page.title": "设备",
+      "hwprofiles.page.title": "硬件配置",
+      "osimages.page.title": "Android 镜像",
+      "settings.page.title": "设置",
+      "troubleshooting.page.title": "故障排除"
+    },
+    "NetworkPage": {
+      "title": "代理设置"
+    },
+    "NotificationItem": {
+      "notification.dismiss": "关闭"
+    },
+    "NotificationPlaceholder": {
+      "no.new.notifications": "暂无通知"
+    },
+    "NotificationSidePanel": {
+      "notification.clearall": "全部关闭"
+    },
+    "OsImageListTab": {
+      "%n.osimages": "%n 个 Android 镜像",
+      "refresh.osimages.tooltip.%1": "刷新 Android 镜像（%1）",
+      "refreshing": "正在获取 Android 镜像…"
+    },
+    "PanelWidgetFooter": {
+      "feedback.label": "提供反馈",
+      "learn.more": "了解详情",
+      "tooltip.upgrade": "解锁全部功能",
+      "upgrade": "升级到 Pro 版"
+    },
+    "PasswordField": {
+      "passwordfield.password.hide": "隐藏密码",
+      "passwordfield.password.show": "显示密码"
+    },
+    "PlayTrack": {
+      "media.audio.format.not.supported": "音频缺失或不受支持"
+    },
+    "PopupValueLabel": {
+      "not.available.abreviation": "N/A"
+    },
+    "ProxyEditor": {
+      "proxy.host": "主机名",
+      "proxy.password": "代理密码",
+      "proxy.port": "端口",
+      "proxy.type": "类型：",
+      "proxy.type.http": "HTTP",
+      "proxy.type.socks5": "SOCKS5",
+      "proxy.username": "代理用户名",
+      "use.authentification": "使用身份验证",
+      "use.proxy": "使用代理"
+    },
+    "QEMUEngine": {
+      "install.error.%1.%2": "Genymotion Desktop 的安装可能已损坏，缺少可执行文件 %1。您可以从 %2 下载最新版本。"
+    },
+    "QObject": {
+      "buy.online": "在线购买",
+      "feature.%1.not.allowed.by.license": "您的许可证不允许使用“%1”功能。",
+      "feature.%1.not.allowed.by.license.tooltip": "您的许可证不允许使用“%1”功能。点击图标查看详情。",
+      "feature.%1.not.available.for.free": "个人版不提供“%1”功能。",
+      "feature.%1.not.available.for.free.tooltip": "个人版不提供“%1”功能。点击图标查看详情。",
+      "feature.not.allowed.by.license": "您的许可证不允许使用此功能。",
+      "feature.not.allowed.by.license.tooltip": "您的许可证不允许使用此功能。点击图标查看详情。",
+      "feature.not.available.for.free": "个人版不提供此功能。",
+      "feature.not.available.for.free.tooltip": "个人版不提供此功能。点击图标查看详情。",
+      "you.can.support.us.here": "升级许可证即可支持 Genymotion 的开发并使用全部功能："
+    },
+    "Recipe": {
+      "android.majorminor.%1": "Android %1",
+      "android.version": "Android 版本",
+      "api.level": "API 级别",
+      "architecture": "架构",
+      "available": "可用",
+      "brand": "品牌",
+      "cpu": "CPU",
+      "create.device": "创建设备",
+      "density": "像素密度",
+      "disk.size": "磁盘大小",
+      "form.factor": "设备形态",
+      "form.factors": "设备形态",
+      "form.factors.tooltip": "此 Android 镜像支持的设备形态",
+      "hwprofile.created.at": "创建时间",
+      "hwprofile.release.date": "发布日期",
+      "hwprofile.updated.at": "更新时间",
+      "image.version": "镜像版本",
+      "in.cache": "已缓存",
+      "model": "型号",
+      "name": "名称",
+      "osimage.download.on.device.creation": "将在创建设备时下载",
+      "ram": "RAM",
+      "ratio": "宽高比",
+      "release.date": "发布日期",
+      "requires.subscription": "需要订阅",
+      "resolution": "分辨率",
+      "screen.size": "屏幕尺寸",
+      "size": "大小",
+      "source": "来源",
+      "status": "状态",
+      "unavailable": "不可用",
+      "updated.date": "更新日期",
+      "version": "版本"
+    },
+    "ReleaseNotes": {
+      "2.10.0": "<p>本版包含 Android Oreo 正式版。</p>\n<p>我们重新设计了架构，提高了稳定性和性能。旧设备需要迁移，可使用我们提供的免费迁移工具。</p>\n<p>所有 Android 4.4 及以上版本的设备均已支持“adb shell screenrecord”，同时取消了 3 分钟的录制时限。</p>\n<p>Genymotion Cloud 设备支持“adb reverse”命令，可访问您网络中指定的内部服务。</p>",
+      "2.11.0": "<p>本次更新修复了若干问题，并新增了“磁盘 I/O”小组件。</p>\n<p>现在可以模拟内部存储速度较慢的设备。这对需要从磁盘读取大量数据的应用尤其有用，例如加载本地图片的相册应用或加载大型文件的游戏。</p>\n<p>祝您使用愉快！</p>\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/old_2_x/#2110\">完整发行说明</a>。</p>",
+      "2.12.0": "<p>本版包含 Android Oreo 正式版。</p>\n<p>我们重新设计了架构，提高了稳定性和性能。旧设备需要迁移，可使用我们提供的免费迁移工具。</p>\n<p>所有 Android 4.4 及以上版本的设备均已支持“adb shell screenrecord”，同时取消了 3 分钟的录制时限。</p>\n<p>Genymotion Cloud 设备支持“adb reverse”命令，可访问您网络中指定的内部服务。</p>\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/old_2_x/#2120\">完整发行说明</a>。</p>",
+      "2.12.1": "已修复通过小组件安装 Open GApps 时出现的错误。",
+      "2.12.2": "<p>内置 adb 已升级至 1.0.40，并已完成兼容性检查。</p>\n<p>只要有新版本，系统就会提示您更新虚拟设备。</p>\n<p>改进了部分错误提示，使其更易理解。</p>\n<p>祝您使用愉快！</p>\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/old_2_x/#2122\">完整发行说明</a>。</p>",
+      "3.0.0": "<p>这是首次采用 Material Design 重新设计的产品界面。</p>\n<p>商业用途仍需许可证。个人用户现可使用全部功能！</p>\n<p>本版包含 Android 9.0 Pie 正式版。</p>\n<p>已修复 Android 8.0 Oreo 的桥接网络功能。</p>\n<p>已知问题：Android Pie 在 macOS 上运行时存在性能问题，我们正在处理。</p>\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/3_x/#300\">完整发行说明</a>。</p>",
+      "3.0.1": "<p>修复了与 VirtualBox 6.0 不兼容的问题。此前可能导致虚拟设备更新失败，且无法调整现有设备的内存大小。</p>\n<p>修复了 gmtool 无法使用 Genymotion Cloud SaaS 上的共享模板创建虚拟设备的问题。</p>\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/3_x/#301\">完整发行说明</a>。</p>\n",
+      "3.0.2": "<p>修复了与 Android SDK 的 platform-tools 28.0.2 所附 adb 工具不兼容的问题。此前可能导致虚拟设备无法启动。</p>\n\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/3_x/#302\">完整发行说明</a>。</p>\n",
+      "3.0.3": "<p>内置 adb 已升级至 1.0.41，并改善了 Windows 从休眠状态恢复后的稳定性。</p>\n\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/3_x/#303\">完整发行说明</a>。</p>\n",
+      "3.0.4": "<p>现在可以更方便地将图片和视频拖入设备。拖入媒体文件后，Android 媒体库会自动刷新，无需重启设备即可在相册中看到新文件。</p>\n<p>新增 440 和 450 DPI 两档像素密度，更准确地模拟 Google Pixel 3 等真机。</p>\n<p>改进了网络错误报告与日志，方便您了解出错原因，也便于支持团队诊断问题。</p>\n<p>我们还为 Android 10 做了最后的调整，预计很快将推出预览版。</p>\n\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/3_x/#304\">完整发行说明</a>。</p>",
+      "3.1.0": "<p>新版本提高了渲染性能，重写了摄像头小组件，完善了 macOS 权限支持，并对界面进行了多项改进。</p>\n\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/3_x/#310\">完整发行说明</a>。</p>",
+      "3.1.1": "<p>Genymotion Desktop 现已支持 Windows 上的 VirtualBox 6.1。我们找到了解决办法，可以避开该版本在 Windows 上长期存在的仅主机网络接口问题。</p>\n\n<p>修复了使用不同像素密度的多台显示器时，旋转设备会导致画面放大的问题。</p>\n\n<p>Linux 上新建设备默认使用 PulseAudio，改善了音频支持。</p>\n\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/3_x/#311\">完整发行说明</a>。</p>\n",
+      "3.1.2": "<p>修复了 GPS 小组件地图显示为空白的问题。</p>",
+      "3.10.0": "<p>集成 Genymotion SaaS，可直接在 Genymotion Desktop 中查看和操作 Genymotion Cloud 虚拟设备。通过自动连接 ADB，远程设备的使用方式与本地设备一致。</p>\n        <p>简化本地虚拟设备的创建流程，支持一键部署。</p>\n        <p>硬件配置和 Android 镜像各有独立的列表页面。</p>\n        <p>选择硬件配置时可预览屏幕效果。</p>\n        <p>Linux 和 macOS 现已提供对 OBS 虚拟摄像头的实验性支持。</p>\n        <p>重新设计了整个界面，布局更简洁，操作更方便。</p>\n        <p>可为每台虚拟设备单独管理剪贴板共享，并在运行时开启或关闭。</p>\n        <p>更新了所有功能图标，使其更易辨认。</p>\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/3_x/#3100\">完整发行说明</a>。</p>",
+      "3.11.0": "<p>深化了 Genymotion SaaS 集成，可直接在应用中创建和删除 Genymotion SaaS 虚拟设备，包括在“Android 镜像”和“硬件配置”页面中操作。</p>\n        <p>GenyShell 可远程连接 Genymotion SaaS 虚拟设备。</p>\n        <p>在 Genymotion 设置的“存储”选项卡中可清理不再使用的 Android 镜像。</p>\n        <p>改进了“磁盘 I/O”小组件，更新了“屏幕捕获”和“电池”小组件。</p>\n        <p>本地虚拟设备也可以使用 Genymotion SaaS 硬件配置。</p>\n        <p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/3_x/#3110\">完整发行说明</a>。</p>",
+      "3.12.0": "<p>现在可直接在设备管理器中停止 Genymotion SaaS 设备，并将当前状态保存到原设备或另存为新设备。</p>\n        <p>Windows 也已默认采用 QEMU 作为虚拟机监控程序，与 Hyper-V 同时运行时性能良好。</p>\n        <p>在“开发者”小组件中可切换 Android 深色模式（Android 10 及以上版本）。</p>\n        <p>重新设计了 Open GApps 小组件，统一本地设备和云设备的操作体验，并更新了“电话”和“磁盘 I/O”小组件的外观。</p>\n        <p>GenyShell 更适合编写脚本和供 AI 智能体调用，交互输入也更方便。</p>\n        <ul>\n        <li>使用 --format json 输出 JSON，支持退出码，可用 help --format json 查看全部命令的说明。</li>\n        <li>可重复指定 -c、用 -f 读取文件或通过标准输入管道一次执行多条命令。添加 --stop-on-error 可在首次失败时停止。</li>\n        <li>支持按名称选择设备，新增 devices status、gps get 和 gps setlocation 命令。</li>\n        <li>交互式终端支持行编辑、用 Tab 键补全参数值、输入纠错建议，并在提示符中显示已选设备。</li>\n        </ul>\n        <p>gmtool 现已适合编写脚本和供 AI 智能体调用。</p>\n        <ul>\n        <li>使用 --format json 输出 JSON，提供更细致的退出码，可用 help --format json 查看全部命令的说明。</li>\n        <li>可按名称、UUID 或 ADB 序列号查找设备。admin start 和 stop 支持 --no-wait，admin wait 可等待设备启动、ADB 就绪或设备停止。</li>\n        <li>新增 auth login 和 logout、用于检查环境的 doctor，以及 storage info 和 clear 命令。</li>\n        <li>提供终端补全和输出格式设置，可将 gmtool 与 GenyShell 的默认输出设为 JSON。</li>\n        </ul>\n        <p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/3_x/#3120\">完整发行说明</a>。</p>",
+      "3.2.0": "<p>Genymotion Desktop 现已支持 OpenGL ES 3，可测试更高级的 3D 代码。</p>\n<p>GPS 小组件可以加载和回放 GPX 文件（仅限持有许可证的用户）。</p>\n<p>模拟器界面采用了全新的 Material 风格，外观更现代。</p>\n<p>提高了 Open GApps 下载功能的可靠性。</p>\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/3_x/#320\">完整发行说明</a>。</p>",
+      "3.2.1": "<p>“gmtool admin list”命令现可正确显示每台设备的 IP 地址，解决了地址均显示为 0.0.0.0 的问题。该问题由 3.2.0 中的一项性能优化引入。</p>\n<p>修复了 Android 10 无法检测前台应用而导致应用共享不可用的问题。</p>\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/3_x/#321\">完整发行说明</a>。</p>",
+      "3.3.0": "<p>本次更新带来了多项变化！</p>\n<p>Android 版本与硬件属性已分离，可自由组合模拟设备和受支持的 Android 版本进行部署。</p>\n<p>新增对 QEMU 虚拟机监控程序的实验性支持。根据您的配置，性能可能大幅提升。新增“快速启动”功能，启动设备时可接着上次的进度继续使用（暂不支持 Windows）。</p>\n<p>可以自定义模拟器工具栏和快捷键。</p>\n<p>系统镜像 3.0.0 现已发布，包含多项改进并支持 Android 11！</p>\n<p>模拟器新增或改进了多个小组件，包括“网络”“媒体注入”和“Android 控制”。</p>\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/3_x/#330\">完整发行说明</a>。</p>",
+      "3.3.1": "<p>在日志归档中补充缺少的设备信息。</p>\n<p>修复使用 QEMU 虚拟机监控程序时的设备升级问题。</p>",
+      "3.3.2": "<p>Windows 和 Linux 支持 VirtualBox 7.0.2 及以上版本。</p>\n<p>修复使用特定 KDE Plasma 主题时模拟器崩溃的问题。</p>\n<p>修复录屏快捷键。</p>\n<p>修复 VirtualBox 中存在非 Genymotion 虚拟机时设备管理器无限重启的问题。</p>",
+      "3.3.3": "<p>macOS 支持 VirtualBox 7.0.2 及以上版本。</p>\n<p>“媒体注入”小组件提供“裁剪”“保持宽高比”和“调整大小”三种模式，可调整图片与视频的画面。</p>\n<p>修复 Android 摄像头方向问题。</p>\n<p>“媒体注入”小组件支持将 GIF 格式文件作为图片输入。</p>\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/3_x/#333\">完整发行说明</a>。</p>",
+      "3.4.0": "<p>本次更新带来了多项变化！</p>\n<p>支持 Apple 芯片（需安装 Rosetta 2）。</p>\n<p>支持默认和自定义外观。</p>\n<p>新增“高级开发者工具”小组件，可快速访问常用的 Android 开发者选项，后续将增加更多选项。</p>\n<p>在支持多显示器的 Android 版本上启用多显示器功能。</p>\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/3_x/#340\">完整发行说明</a>。</p>",
+      "3.5.0": "<p>新增“基带”小组件，可设置网络和 SIM 卡的运营商属性。</p>\n<p>GPS 轨迹回放支持 KML。</p>\n<p>改进了 GPS 小组件的使用体验。</p>\n<p>改进了 gmtool 与 Genymotion 之间基于事件的通信。</p>\n<p>“gmtool admin list”命令支持 JSON 输出。</p>\n<p>修复删除快捷方式的图标。</p>",
+      "3.5.1": "<p>修复克隆设备的启动问题。</p>\n<p>修复按回车键克隆设备时出现的问题。</p>\n<p>提高了 VirtualBox 在 Windows 上的可靠性。</p>\n<p>为测试版系统镜像添加“测试版”标记。</p>",
+      "3.6.0": "<p>新增“生物识别”小组件，可模拟通过指纹验证。</p>\n<p>使用 QEMU 时可禁用快速启动。</p>\n<p>重启虚拟设备后会保留 Android 摄像头输入设置。</p>\n<p>GenyShell 新增 -n 选项，可指定默认设备。</p>\n<p>修复了同时使用 GenyShell、多个设备和 QEMU 时的问题。</p>",
+      "3.7.0": "<p>部署虚拟设备或在设备运行期间，可以动态开启或关闭 root 权限。</p>\n<p>新增新闻和更新动态。</p>\n<p>移除过时的启动操作，部分情况下可提高启动速度。</p>\n<p>修复了使用代理时虚拟设备的启动问题。</p>",
+      "3.7.1": "<p>修复 Desktop 3.7.0 引入的问题。全新安装后，新建虚拟设备可能失败，或设备可能被部署到工作目录。如遇后一种情况，必须重新创建虚拟设备。</p>",
+      "3.8.0": "<p>通过“设备联动”，可以用智能手机采集触摸事件和运动传感器数据。</p>\n<p>“运动传感器”可模拟加速度计、磁力计和陀螺仪，也可以通过“设备联动”使用智能手机提供传感器数据。</p>\n<p>更新后的 Android 镜像（12.0 及以上版本）支持高分辨率摄像头注入。</p>\n<p>连接游戏手柄即可畅玩 Android 游戏，体验更有沉浸感（支持 Android 12 及以上版本）。</p>\n<p>Android 12 及以上版本支持动态切换 root 权限。</p>\n<p>改进了高 DPI 屏幕支持。</p>\n<p>修复了 macOS 上的剪切、复制和粘贴快捷键。</p>\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/3_x/#380\">完整发行说明</a>。</p>",
+      "3.9.0": "<p>本次更新支持 Android 15，并开始集成 Genymotion SaaS，可查看和访问正在运行的云实例。界面经过大幅调整，精简了设备列表，新增设置页面，以便管理存储和软件更新。敬请期待即将发布的 v4 版本，届时界面将有更大变化！</p>\n<p>以上仅列出部分改动，详情请参阅<a href=\"https://docs.genymotion.com/changelog/desktop/3_x/#390\">完整发行说明</a>。</p>",
+      "current.version": "当前版本：",
+      "full.changelog": "完整更新日志",
+      "genymotion.updates": "Genymotion 更新",
+      "latest.version.available": "可用的最新版本：",
+      "new.version.available": "有新版本可用",
+      "no.internet.connection": "未连接到互联网",
+      "popup.title": "Genymotion 新功能",
+      "previous.changelog": "历史更新日志",
+      "read.more": "了解更多",
+      "up.to.date": "已是最新版本",
+      "whats.new.%1": "%1 新功能"
+    },
+    "RssController": {
+      "news.and.update": "新闻与更新",
+      "read.more": "了解更多"
+    },
+    "SaveCloudDeviceWorker": {
+      "create.hwprofile.authentication.failed": "创建硬件配置时身份验证失败",
+      "create.hwprofile.failed": "无法创建硬件配置",
+      "create.hwprofile.invalid.request": "创建硬件配置时请求无效",
+      "create.hwprofile.network.failed": "创建硬件配置时网络连接异常",
+      "create.hwprofile.not.allowed": "无权创建硬件配置",
+      "create.recipe.authentication.failed": "创建设备模板时身份验证失败",
+      "create.recipe.failed": "无法创建设备模板",
+      "create.recipe.invalid.request": "创建设备模板时请求无效",
+      "create.recipe.network.failed": "创建设备模板时网络连接异常",
+      "create.recipe.not.allowed": "无权创建设备模板",
+      "recipe.must.not.be.saving": "正在保存此设备模板。此操作可能需要几分钟，请稍后重试。",
+      "recipe.not.supported.form.factor": "硬件配置中的设备形态与所选 Android 镜像不匹配",
+      "update.hwprofile.authentication.failed": "更新硬件配置时身份验证失败",
+      "update.hwprofile.failed": "无法更新硬件配置",
+      "update.hwprofile.invalid.request": "更新硬件配置时请求无效",
+      "update.hwprofile.network.failed": "更新硬件配置时网络连接异常",
+      "update.hwprofile.not.allowed": "无权更新硬件配置",
+      "update.hwprofile.not.found": "找不到硬件配置",
+      "update.recipe.authentication.failed": "更新设备模板时身份验证失败",
+      "update.recipe.failed": "无法更新设备模板",
+      "update.recipe.invalid.request": "更新设备模板时请求无效",
+      "update.recipe.network.failed": "更新设备模板时网络连接异常",
+      "update.recipe.not.allowed": "无权更新设备模板",
+      "update.recipe.not.found": "未找到设备模板"
+    },
+    "SearchTextField": {
+      "search": "搜索"
+    },
+    "SettingsController": {
+      "qemu.label": "QEMU（默认）",
+      "virtualbox.label": "VirtualBox"
+    },
+    "SettingsPage": {
+      "page.account": "账号",
+      "page.adb": "ADB",
+      "page.device": "设备",
+      "page.hypervisor": "虚拟机监控程序",
+      "page.misc": "其他",
+      "page.network": "网络",
+      "page.storage": "存储",
+      "page.update": "更新"
+    },
+    "SharedHwProfileNotice": {
+      "hwprofile.edition.apply.to.all": "应用到所有设备",
+      "hwprofile.edition.apply.to.this.device.only": "仅应用到此设备",
+      "hwprofile.edition.apply.to.this.device.only.hint": "（将创建新的硬件配置）",
+      "hwprofile.edition.create.new.hwprofile": "新建硬件配置",
+      "hwprofile.edition.create.new.notice.warning": "此硬件配置为只读。更改将另存为新的硬件配置，并以此虚拟设备的名称命名。",
+      "hwprofile.edition.new.hwprofile.name": "新硬件配置的名称",
+      "hwprofile.edition.shared.notice.warning": "修改此设备的硬件配置还会影响<b>其他 %n 台设备。</b>"
+    },
+    "SkinComboBox": {
+      "skin.path.noskin": "无皮肤"
+    },
+    "SoftwareUpdateController": {
+      "genymotion.%1.is.available": "Genymotion v%1 已发布！请下载并安装新版本以更新 Genymotion。",
+      "genymotion.deprecation.notice": "必须升级",
+      "genymotion.update.available": "有新版本可用",
+      "genymotion.will.cease.to.function.on.%1.(%n.days.left).please.upgrade": "您使用的 Genymotion Desktop 版本将于 %1 停止运行（还剩 %n 天）。请升级。",
+      "see.changes.genymotion": "更新",
+      "upgrade.genymotion": "升级"
+    },
+    "SortFilterController": {
+      "formfactor.automotive": "车载设备",
+      "formfactor.phone": "手机",
+      "formfactor.tablet": "平板电脑",
+      "formfactor.tv": "电视",
+      "formfactor.watch": "手表"
+    },
+    "StartupView": {
+      "startup.booting": "正在启动系统…",
+      "startup.version.%1": "版本 %1"
+    },
+    "StopCloudInstancePopup": {
+      "stop.instance.choice.save.as": "另存为新设备",
+      "stop.instance.choice.save.as.text": "将所有更改保存到新设备。",
+      "stop.instance.choice.stop.text": "停止设备并放弃所有更改。",
+      "stop.instance.choice.update.text": "将更改保存到当前设备，覆盖之前的版本。",
+      "stop.instance.device.name": "设备名称",
+      "stop.instance.discard.text": "设备即将停止。自启动以来所做的所有更改都将丢失。",
+      "stop.instance.discard.title": "停止并放弃更改",
+      "stop.instance.os.image.name": "Android 镜像名称",
+      "stop.instance.os.image.name.empty": "Android 镜像名称不能为空",
+      "stop.instance.save.as.confirm": "另存为新设备",
+      "stop.instance.save.as.text.%1": "创建一台包含所有更改的新设备。原设备 <b>%1</b> 保持不变。",
+      "stop.instance.save.as.title": "另存为新设备",
+      "stop.instance.saving.info": "保存需要几分钟。设备将停止运行。",
+      "stop.instance.started.%1": "启动时间：%1",
+      "stop.instance.title.%1": "停止 %1",
+      "stop.instance.unsaved.changes.warning": "所有未保存的更改都将丢失。",
+      "stop.instance.update.new.os.image.text.%1": "Android 镜像 <b>%1</b> 是官方镜像，无法修改。更改将保存到新镜像中，此设备将改用新镜像。",
+      "stop.instance.update.text": "更改将保存到以下设备，覆盖其当前版本。这会影响使用该设备的所有用户。",
+      "stop.instance.update.title": "更新设备"
+    },
+    "StoragePage": {
+      "active.devices.size.%1": "活动设备：%1",
+      "cache.size.%1": "临时文件：%1",
+      "caches": "缓存",
+      "clear.cache": "清除",
+      "clear.cache.dialog.content": "确定要删除以下文件吗？<ul><li>临时文件</li><li>缓存文件</li><li>Genymotion 日志</li></ul>",
+      "clear.cache.dialog.title": "清除缓存",
+      "clear.orphan.system.images.dialog.content": "确定要删除不再被任何虚拟设备使用的 Android 镜像吗？",
+      "clear.orphan.system.images.dialog.title": "清理闲置的 Android 镜像",
+      "clear.ova.cache.dialog.content": "确定要清除已下载的 Android 镜像吗？",
+      "clear.ova.cache.dialog.title": "清除 Android 镜像缓存",
+      "force.refresh": "强制刷新",
+      "inactive.device.tooltip": "这些设备是使用其他虚拟机监控程序创建的。<br>\n请切换虚拟机监控程序以访问这些设备。",
+      "inactive.devices.size.%1": "非活动设备：%1",
+      "media.folder.size.%1": "媒体文件夹：%1",
+      "orphan.system.images.size.%1": "闲置的 Android 镜像：%1",
+      "orphan.system.images.tooltip": "这些 Android 基础镜像已不再被任何虚拟设备使用。<br>\n可安全删除这些镜像以释放磁盘空间。<br>\n注意：仅适用于 QEMU 虚拟设备。",
+      "others": "其他",
+      "ova.cache.size.%1": "已下载的 Android 镜像：%1",
+      "system.images.size.%1": "系统镜像：%1",
+      "system.images.tooltip": "虚拟终端使用的 Android 基础镜像。<br>\n相同版本的虚拟终端共用 Android 镜像。<br>\n这些镜像由 Genymotion 软件管理。",
+      "temporary.files.tooltip": "包括应用归档文件、日志和缓存。",
+      "title": "存储",
+      "virtual.devices": "虚拟设备"
+    },
+    "StyledPopup": {
+      "tooltip.close": "关闭"
+    },
+    "SubscribePopup": {
+      "subscribe.popup.contact.manager": "感兴趣？请联系组织管理员申请团队订阅",
+      "subscribe.popup.firstParagraph": "您似乎还没有订阅 Genymotion SaaS。",
+      "subscribe.popup.maybeLater": "以后再说",
+      "subscribe.popup.secondParagraph": "订阅后，即可在云端即时启动实例，<b>兼顾本地运行的速度和云端的强大性能</b>。无论在哪里工作，您都能使用这套完整的工具。",
+      "subscribe.popup.subscribe": "订阅",
+      "subscribe.popup.title": "体验 Genymotion 的全部功能"
+    },
+    "TableCounterLabel": {
+      "(%1 of %2)": " （%1 / %2）"
+    },
+    "TnCPage": {
+      "button.retry": "重试",
+      "i.agree.tnc": "我已了解并同意《条款与条件》。",
+      "please.read.tnc.%1": "要继续使用 Genymotion 及其服务，请阅读并接受<a href=\"%1\">最新的《条款与条件》</a>。",
+      "step.tnc": "条款与条件",
+      "tnc.title": "条款与条件"
+    },
+    "TroubleshootingPage": {
+      "blog": "博客",
+      "documentation": "文档",
+      "generate.logs": "生成日志",
+      "open.source.licenses": "开源许可证",
+      "suggestions": "意见与建议",
+      "support": "技术支持"
+    },
+    "UiController": {
+      "genymotion.log.archive.has.been.generated.under.%1": "Genymotion 日志压缩包已保存到 %1",
+      "hwprofile.%1.created": "已创建硬件配置“%1”。",
+      "hwprofile.created": "已创建硬件配置"
+    },
+    "UpdatePage": {
+      "get.genymotion": "下载",
+      "see.changes.genymotion": "新功能"
+    },
+    "UsagePage": {
+      "agree": "同意",
+      "already.own.license": "注册 Desktop 许可证",
+      "buy.a.license.%1": "<a href=\"%1\">购买许可证</a>",
+      "cloud.use.information": "如果您已订阅 Genymotion SaaS（云服务），即可通过 Genymotion Desktop 远程操作云设备并使用全部功能，无需额外的许可证。",
+      "condition.of.use": "使用全部本地功能需要有效的 Desktop 许可证。",
+      "genymotion.license.page.subtitle": "Genymotion Desktop 许可方式",
+      "genymotion.require.license": "选择使用方式",
+      "get.a.trial.%1": "<a href=\"%1\">申请试用</a>",
+      "personal.information.content.%1": "<p>请注意以下事项： </p>\n<p>   1. “个人使用”版并非试用版。如需在购买许可证前试用 Genymotion Desktop，请使用试用许可证。<br>\n具体操作请参阅<a href=\"%1\">这篇文章</a>。</p>\n<p>   2. 选择“个人使用”即表示您同意不再享受我们技术支持团队提供的任何技术帮助。</p>",
+      "personal.information.title": "个人使用须知",
+      "personal.use.information": "个人版仅限非商业用途，只提供少量本地功能。",
+      "step.usage": "使用方式",
+      "use.genymotion.cloud": "我使用 Genymotion SaaS"
+    },
+    "WelcomeWizard": {
+      "button.next": "下一步"
+    },
+    "WorkerArea": {
+      "dismiss.button.tooltip": "忽略",
+      "retry.button.tooltip": "重试"
+    },
+    "common": {
+      "apply": "应用",
+      "back": "返回",
+      "column.source": "来源",
+      "create": "创建",
+      "device.name.duplicate": "其他设备已使用此名称",
+      "device.name.empty": "设备名称不能为空",
+      "device.name.invalid": "设备名称包含无效字符",
+      "help": "帮助",
+      "notification": "通知",
+      "open": "打开",
+      "refresh": "刷新",
+      "software.emulation.enabled.hyperv.%1": "检测到 Hyper-V，VirtualBox 已切换到软件模拟，运行速度可能较慢 🐌。<a href=\"%1\">查看解决方法</a>。",
+      "source.you": "您",
+      "tab.cloud": "云端",
+      "tab.local": "本地"
+    },
+    "contact": {
+      "contact.support.%1": "请访问 <a href=\"%1\">Genymotion 帮助中心</a>。"
+    },
+    "main": {
+      "menu.about": "关于 &Genymotion",
+      "menu.account": "账号",
+      "menu.blog": "博客",
+      "menu.doc": "文档",
+      "menu.feedback": "反馈",
+      "menu.generate.log.archive": "生成日志",
+      "menu.genymotion": "&Genymotion",
+      "menu.help": "帮助(&H)",
+      "menu.quit": "退出(&Q)",
+      "menu.releaseNote": "新功能",
+      "menu.settings": "设置(&S)",
+      "menu.support": "技术支持"
+    },
+    "opengl": {
+      "gl.error.title": "OpenGL 配置问题",
+      "gl.not.found": "您的显卡似乎不兼容。Genymotion 需要支持 3D 加速的显卡，以及兼容 OpenGL 的最新显卡驱动程序。",
+      "gl.too.old": "您的显卡支持的 OpenGL 版本过低。Genymotion 至少需要 OpenGL 2.0。建议更新显卡驱动程序。"
+    },
+    "vbox": {
+      "error.hostonly.deletion.%1.%2": "删除网络接口 %1 时出错。请检查 VirtualBox 配置，您可能需要手动删除该网络接口（参见 %2）。",
+      "hostonly.config.error.%1": "配置 VirtualBox 仅主机网络接口“%1”时出错。",
+      "hostonly.creation.error": "尝试创建 VirtualBox 仅主机网络接口时出错。",
+      "not.installed.error.%1": "Genymotion 已配置为使用 VirtualBox，但尚未安装 VirtualBox。<br><br>建议切换到默认的虚拟机监控程序 QEMU。请在命令行中运行“gmtool config set hypervisor qemu”，然后重启 Genymotion。<br><br>如需继续使用 VirtualBox，请从<a href=\"%1\">这里</a>下载并安装推荐版本。",
+      "too.old.version.%1.%2": "Genymotion 不支持 VirtualBox %1。<br><br>建议切换到默认的虚拟机监控程序 QEMU。请在命令行中运行“gmtool config set hypervisor qemu”，然后重启 Genymotion。<br><br>如需继续使用 VirtualBox，请卸载当前版本，再从<a href=\"%2\">这里</a>下载并安装推荐版本。",
+      "too.recent.version.%1.%2.%3": "Genymotion 与 VirtualBox %1 及更高版本不兼容（当前版本为 %2）。<br><br>建议切换到默认的虚拟机监控程序 QEMU。请在命令行中运行“gmtool config set hypervisor qemu”，然后重启 Genymotion。<br><br>如需继续使用 VirtualBox，请卸载当前版本，再从<a href=\"%3\">这里</a>下载并安装推荐版本。",
+      "unsupported.version.%1.%2": "Genymotion 与 VirtualBox %1 不兼容。<br><br>建议切换到默认的虚拟机监控程序 QEMU。请在命令行中运行“gmtool config set hypervisor qemu”，然后重启 Genymotion。<br><br>如需继续使用 VirtualBox，请卸载当前版本，再从<a href=\"%2\">这里</a>下载并安装推荐版本。"
+    },
+    "vmengine": {
+      "compatibility.title": "兼容性问题",
+      "config.title": "配置虚拟化引擎失败",
+      "install.title": "加载虚拟化引擎失败"
+    }
+  },
+  "player": {
+    "AbstractOpenGappsController": {
+      "corrupted.package": "Open GApps 压缩包已损坏。是否重试？",
+      "dialog.flash.progress": "正在刷入压缩包…",
+      "download.failed": "下载 Open GApps 失败。",
+      "download.failed.connection": "下载 Open GApps 失败。请检查互联网连接后重试。",
+      "downloading.file": "正在下载 Open GApps…",
+      "downloading.file.%0": "正在下载 Open GApps…（%0）",
+      "installation.failed": "安装 Open GApps 失败。",
+      "opengapps.unavailable": "此虚拟设备无法使用 Open GApps。",
+      "sideload.failed": "传输 Open GApps 失败。请重试。"
+    },
+    "AbstractOsImageListModel": {
+      "details.image.version": "镜像版本：",
+      "details.release.date": "发布日期：",
+      "details.source": "来源："
+    },
+    "AbstractPlayerApp": {
+      "ssl.error.text.%1": "域名 <b>%1</b> 出现 SSL 错误。是否继续并忽略此域名今后出现的所有 SSL 错误？",
+      "ssl.error.title": "SSL 错误"
+    },
+    "ActionsController": {
+      "toolbar.add": "自定义工具栏",
+      "toolbar.back": "返回",
+      "toolbar.clipboardsharing": "共享剪贴板",
+      "toolbar.fold": "折叠",
+      "toolbar.home": "主屏幕",
+      "toolbar.menu": "菜单",
+      "toolbar.overview": "最近任务",
+      "toolbar.pixelperfect": "像素原尺寸显示",
+      "toolbar.power": "电源",
+      "toolbar.rotate": "旋转",
+      "toolbar.rotate-left": "向左旋转",
+      "toolbar.rotate-right": "向右旋转",
+      "toolbar.toggle.fullscreen": "切换全屏",
+      "toolbar.toggle.toolbar": "显示或隐藏工具栏",
+      "toolbar.unfold": "展开",
+      "toolbar.volume-down": "降低音量",
+      "toolbar.volume-up": "提高音量",
+      "tooltip.booting": "虚拟设备尚未就绪。请等待设备启动完成后再使用此功能。",
+      "tooltip.clipboardsharing.disabled": "已禁用剪贴板共享",
+      "tooltip.clipboardsharing.enabled": "已启用剪贴板共享",
+      "tooltip.disabled.multiscreen": "多屏模式下不可用",
+      "tooltip.screencast.browse": "查看文件",
+      "tooltip.screencast.screenshot": "截屏",
+      "tooltip.screencast.video": "录屏"
+    },
+    "AdbClientUtils": {
+      "abis.unsuported.for.arm64.error": "要安装的应用与设备架构不兼容。此设备仅支持 arm64-v8a ABI。",
+      "abis.unsuported.for.x86.error": "要安装的应用与设备架构不兼容。此设备仅支持 x86 ABI。",
+      "abis.unsuported.for.x86_64.error": "要安装的应用与设备架构不兼容。此设备仅支持 x86 和 x86_64 ABI。",
+      "generic.abis.unsuported.error": "要安装的应用与设备架构不兼容。",
+      "unknown.error": "有关详细信息，请查看 Genymotion 日志。"
+    },
+    "AmbientSensorsWidget": {
+      "ambient.sensors.proximity": "距离传感器"
+    },
+    "AndroidControlsController": {
+      "android.baseband.call": "拨号",
+      "android.baseband.end_call": "挂断",
+      "android.controls.calls": "通话",
+      "android.controls.down": "下",
+      "android.controls.dpad": "方向键",
+      "android.controls.left": "左",
+      "android.controls.media": "媒体控制",
+      "android.controls.right": "右",
+      "android.controls.up": "上",
+      "android.controls.volume": "音量",
+      "android.media.forward": "快进",
+      "android.media.next": "下一首",
+      "android.media.pause": "暂停",
+      "android.media.play": "播放",
+      "android.media.previous": "上一首",
+      "android.media.rewind": "快退",
+      "android.media.stop": "停止",
+      "android.media.vol_down": "降低音量",
+      "android.media.vol_up": "提高音量"
+    },
+    "AuthService": {
+      "activation.max.limit.reached": "已激活的工作站数量达到许可证允许的上限。",
+      "bad.credentials": "邮箱地址或密码错误",
+      "connection.refused": "连接被拒绝",
+      "content.access.denied": "访问被拒绝。",
+      "empty.credentials": "未提供凭据。",
+      "expired.cookie": "会话已过期。",
+      "feature.not.available.for.this.profile": "您的账号无法使用此功能。",
+      "genymotion.client.error": "Genymotion 客户端错误",
+      "genymotion.version.error": "当前版本的 Genymotion 与许可证服务器不兼容。请从 %1 下载并安装最新版 Genymotion。",
+      "host.not.found": "无法连接到服务器。",
+      "invalid.reply.from.server": "服务器返回的响应无效。",
+      "license.already.used": "此许可证密钥已被使用",
+      "license.does.not.exist": "此许可证密钥无效",
+      "license.expired": "您的许可证已过期。",
+      "license.not.registered": "您的 Genymotion 账号尚未注册任何许可证。",
+      "license.not.yet.valid": "您的许可证尚未到生效日期。",
+      "license.trial.already.activated.on.machine": "此计算机已使用过 Genymotion 试用许可证，无法再次激活试用许可证。",
+      "license.trial.already.used.account": "您的账号已注册过 Genymotion 试用许可证，无法再次注册试用许可证。",
+      "license.trial.already.used.machine": "此计算机已使用过 Genymotion 试用许可证，无法再次注册试用许可证。",
+      "network.error": "网络错误",
+      "no.license.server.provided": "未指定许可证服务器",
+      "no.more.token": "许可证数量已达上限，请联系管理员",
+      "no.offline.permission": "您无权申请离线许可证令牌。",
+      "not.connected": "连接 Genymotion 网站超时",
+      "not.implemented": "服务器不支持处理此请求所需的功能。",
+      "offline.token.forbidden": "许可证服务器未启用离线许可证，将续订当前许可证。如需了解详情，请联系管理员。",
+      "offline.token.invalid.duration": "申请的有效期过长。如需了解详情，请联系管理员。",
+      "proxy.authentication.required": "代理服务器要求进行身份验证",
+      "proxy.connection.refused": "代理服务器拒绝了连接",
+      "proxy.timeout.error": "连接代理服务器超时",
+      "server.error": "服务器在激活 Genymotion 时遇到问题。如果问题仍然存在，请联系 Genymotion 技术支持。",
+      "server.in.maintenance": "服务器暂时不可用",
+      "timeout.error": "超时错误",
+      "tnc.rejected": "已拒绝条款和条件（TNC）。",
+      "token.invalid": "您的许可证无效，请联系管理员",
+      "token.validity.empty": "Genymotion 无法验证您的许可证。请确保 Genymotion 能够访问我们的服务器，然后重启 Genymotion。",
+      "token.validity.error": "您的许可证无效，请联系管理员",
+      "too.many.requests": "尝试次数过多，请稍后重试",
+      "unable.to.generate.uuid": "获取许可证信息时出错。请联系 Genymotion 技术支持。",
+      "unable.to.login": "无法登录",
+      "unauthorized.domain": "此许可证服务器不接受您在 Genymotion 账号中使用的邮箱域名。",
+      "unknown.error": "未知错误。",
+      "unknown.onsite.user": "未知用户。"
+    },
+    "BasebandWidget": {
+      "apply": "应用",
+      "invalid.warning": "值无效",
+      "mcc.mnc": "MCC/MNC：",
+      "mcc.mnc.tooltip": "“移动国家代码”和“移动网络代码”的组合<br/>用于唯一标识移动网络运营商。",
+      "mcc.warning": "MCC 不能为空",
+      "mnc.warning": "MNC 不能为空",
+      "msin": "MSIN：",
+      "msin.incompatible.warning": "MSIN 与 MCC/MNC 不兼容",
+      "msin.tooltip": "“移动用户识别码”用于<br/>唯一标识一部手机。",
+      "msin.warning": "MSIN 不能为空",
+      "name": "名称：",
+      "name.tooltip": "运营商名称",
+      "name.warning": "名称不能为空",
+      "network.operator": "网络运营商",
+      "network.operator.tooltip": "漫游时，当前网络的运营商<br/>可能与 SIM 卡运营商不同。",
+      "phone.number": "电话号码：",
+      "phone.number.warning": "电话号码不能为空",
+      "placeholder.mcc": "320",
+      "placeholder.mnc": "020",
+      "placeholder.msin": "1234567890",
+      "placeholder.name": "Verizon",
+      "placeholder.number": "00447911123456",
+      "sim.operator": "SIM 卡运营商"
+    },
+    "BiometricsWidget": {
+      "biometrics.auth.required": "当前是否需要生物识别验证",
+      "biometrics.auto.accept": "自动通过生物识别验证",
+      "false": "否",
+      "fingerprint.dirty": "传感器有污渍",
+      "fingerprint.insufficient": "信息不足",
+      "fingerprint.partial": "指纹不完整",
+      "fingerprint.recognized": "已识别",
+      "fingerprint.toofast": "移动过快",
+      "fingerprint.unrecognized": "未识别",
+      "true": "是"
+    },
+    "CameraController": {
+      "crop.to.fit": "裁剪",
+      "keep.aspect.to.fit": "保持宽高比",
+      "stretch.to.fit": "调整大小"
+    },
+    "CameraList": {
+      "cameralist.%n.camera(s).found.refresh": "（找到 %n 个摄像头）",
+      "cameralist.title": "摄像头",
+      "no.camera.permission.details": "Genymotion 未获准使用摄像头，<br/>可在系统隐私设置中授予访问权限。",
+      "software.camera.help": "实验性功能：使用高分辨率可能导致运行不稳定。",
+      "software.camera.unsupported": "Windows 不支持此功能。"
+    },
+    "CameraPanel": {
+      "camerapanel.back": "后置：",
+      "camerapanel.front": "前置：",
+      "camerapanel.title": "视频"
+    },
+    "CloneDeviceWorker": {
+      "check.device.null": "正在检查设备是否存在",
+      "check.device.stop": "正在检查设备状态",
+      "clone.done": "克隆成功",
+      "clone.inprogress": "正在克隆…"
+    },
+    "CloudInstanceListController": {
+      "cloud.authentication.failed": "身份验证失败",
+      "cloud.instance.not.found": "未找到实例",
+      "cloud.network.failed": "网络连接异常",
+      "cloud.not.allowed": "不允许执行此操作",
+      "cloud.recipe.not.found": "未找到设备模板",
+      "delete.recipe.failed": "无法删除设备模板",
+      "delete.recipe.invalid.request": "请求无效",
+      "save.instance.failed": "无法保存设备",
+      "save.instance.invalid.request": "无法使用这些参数保存设备",
+      "save.instance.not.online": "设备必须在线才能保存",
+      "start.instance.already.exists": "此实例名称已存在",
+      "start.instance.disposable.failure": "无法启动实例",
+      "start.instance.group.allocation.reached": "此组的实例数量已达配额上限",
+      "start.instance.invalid.license": "许可证无效，请联系技术支持",
+      "start.instance.license.expired": "许可证已过期",
+      "start.instance.no.slot.available": "可用资源不足，无法启动此实例",
+      "start.instance.too.many.running.instances": "正在运行的实例数量已达上限",
+      "stop.instance.disposable.failure": "无法停止实例",
+      "stop.instance.not.online.hint": "请等设备上线后再保存",
+      "stop.instance.not.owned.hint": "只有启动此设备的人才能保存它",
+      "stop.instance.save.as.not.allowed.hint": "只有此设备的所有者或其所在组织的成员才能将其另存为新设备",
+      "stop.instance.update.not.allowed.hint": "只有同时拥有此设备及其 Android 镜像的用户才能更新此设备"
+    },
+    "CloudOsImageListModel": {
+      "details.updated.date": "更新日期："
+    },
+    "CommonNetworkWidget": {
+      "download.delay.label": "下载延迟：",
+      "download.packet.loss.label": "下载丢包率：",
+      "download.speed.label": "下载速度：",
+      "upload.delay.label": "上传延迟：",
+      "upload.packet.loss.label": "上传丢包率：",
+      "upload.speed.label": "上传速度："
+    },
+    "CommonTranslations": {
+      "button.refresh": "刷新",
+      "tooltip.incompatible-device": "此虚拟设备不支持该功能",
+      "tooltip.not-allowed": "使用此功能需要付费许可证"
+    },
+    "ConnectionIndicator": {
+      "connected": "实时更新：已连接",
+      "connecting": "实时更新：正在重新连接",
+      "disconnected": "实时更新：连接已断开，正在重新连接"
+    },
+    "DeveloperWidget": {
+      "android.touches.label": "显示点按操作",
+      "android.touches.tooltip": "点按时显示视觉反馈",
+      "animation.label": "启用动画",
+      "animation.tooltip": "启用所有动画（窗口动画和过渡动画）",
+      "dark.mode.label": "深色模式",
+      "dark.mode.tooltip": "在深色和浅色 Android 系统主题之间切换",
+      "desktop.mode.label": "强制使用桌面模式",
+      "desktop.mode.tooltip": "强制启用实验性桌面模式。<br/>仅适用于多屏设备。<br/>",
+      "desktop.mode.warning.reboot": "重启设备以应用此更改",
+      "desktop.mode.warning.waiting": "请稍候…",
+      "layout.bounds.label": "显示布局边界",
+      "layout.bounds.tooltip": "显示裁剪边界、外边距等",
+      "pointer.location.label": "显示指针位置",
+      "pointer.location.tooltip": "在屏幕上叠加显示指针的当前位置",
+      "root.access.label": "root 权限",
+      "root.access.tooltip": "向 adb、Shell 和应用授予 root 权限。<br/>部分应用可能会拒绝启动。<br/>",
+      "root.access.unavailable.tooltip": "此 Android 版本不支持该功能。"
+    },
+    "DeviceAction": {
+      "tooltip.opengl.not.supported": "您的硬件不支持 OpenGL 3.3"
+    },
+    "DeviceLinkController": {
+      "adb.not.configured": "未配置 ADB 工具",
+      "android.version.minimum.required": "不支持此 Android 版本",
+      "android.version.minimum.required.tooltip": "使用远程控制小组件需要 Android %1",
+      "no.device.selected": "未选择设备",
+      "unable.to.connect.device": "无法连接到设备",
+      "unable.to.connect.device.tooltip": "无法将设备连接到 ADB 工具。请尝试运行 adb connect。",
+      "unable.to.set.adb.forward.preview": "无法连接到设备显示屏",
+      "unable.to.set.adb.forward.sensors": "无法连接到设备传感器",
+      "unable.to.start.application": "无法启动 Genymotion Link 应用",
+      "unable.to.uninstall.application": "无法卸载 Genymotion Link 应用"
+    },
+    "DeviceLinkDecoController": {
+      "device.link.disabled": "已禁用设备联动",
+      "device.link.enabled": "已启用设备联动"
+    },
+    "DeviceLinkStatusComponent": {
+      "device.connected": "设备联动",
+      "no.device.connected": "未连接设备",
+      "setup.device.link": "设置设备联动"
+    },
+    "DeviceLinkTab": {
+      "available.devices": "可用设备",
+      "description.plug.phone": "使用智能手机采集触摸事件和运动传感器数据。<br /><br />Genymotion 将在手机上安装 Genymotion Link 应用。您<u>必须</u>在手机上启用调试模式。",
+      "device.linked": "设备已联动",
+      "link.device": "联动设备",
+      "no.compatible.device": "无兼容设备",
+      "screen.mirroring": "同步屏幕和触摸事件",
+      "title.plug.phone": "请通过 USB 连接手机",
+      "unlink.device": "解除设备联动",
+      "whitescreen.info.%1": "视频流一直没有画面或无法启动？请<a href=\"%1\">查看详情</a>。"
+    },
+    "DeviceListController": {
+      "add.cant.configure.network": "配置网络时出错",
+      "add.cant.create.disk": "无法为虚拟终端创建磁盘",
+      "add.cant.create.sharedfolder": "无法为虚拟终端创建共享文件夹",
+      "add.cant.import.ova": "创建虚拟终端时出错",
+      "add.cant.set.properties": "无法设置属性",
+      "clone.device.already.exist": "已存在同名虚拟设备",
+      "clone.device.null": "未找到设备",
+      "clone.device.running": "克隆前请先停止虚拟设备",
+      "clone.disk.full": "磁盘空间不足",
+      "clone.error": "克隆失败（详见 Genymotion 日志）",
+      "delete.virtual.device.failed": "删除虚拟设备失败",
+      "delete.virtual.device.running.error": "删除前请先停止虚拟设备",
+      "download.failed": "下载文件失败",
+      "download.file.corrupted": "下载的文件已损坏",
+      "edition.failed.to.set.properties": "编辑设备属性失败",
+      "edition.virtual.device.running.error": "编辑前请先停止虚拟设备",
+      "factory.reset.device.still.running": "重置前请先停止虚拟设备",
+      "factory.reset.no.backup": "未找到出厂备份",
+      "factory.reset.no.feature": "此虚拟设备已升级，无法恢复出厂设置。\n        请部署新的虚拟设备。",
+      "factory.reset.upgraded.device.cannot.be.reset": "此虚拟设备已升级，无法恢复出厂设置。\n        请部署新的虚拟设备。",
+      "update.create.backup.failed": "创建备份设备失败",
+      "update.delete.backup.failed": "移除临时备份设备失败",
+      "update.device.apk.failed": "未能刷入所有可归档的数据",
+      "update.device.clone.disk.failed": "克隆设备磁盘失败",
+      "update.device.clone.properties.failed": "克隆设备属性失败",
+      "update.device.creation.failed": "写入更新后的设备数据失败",
+      "update.device.not.found": "未找到设备",
+      "update.device.still.running": "设备仍在运行",
+      "update.template.invalid": "模板无效",
+      "update.template.not.found": "没有与此设备匹配的模板"
+    },
+    "DownloadOsImageWorker": {
+      "%1MB / %2MB": "%1MB / %2MB",
+      "initialize.download": "正在初始化下载"
+    },
+    "DragNDropDecoController": {
+      "drop.message": "将文件拖放到此处即可上传到设备"
+    },
+    "DragNDropManager": {
+      "copy.success.to": "文件已复制到：%1",
+      "dialog.check.progress": "正在检查文件…",
+      "dialog.flash.progress": "正在刷入压缩包…",
+      "dialog.push.progress": "正在传输文件…",
+      "drag-n-drop.adb.unavailable": "未配置 ADB 工具时，无法将文件拖放到虚拟设备。<br /><br />请在“设置 > ADB”中指定 Android SDK 路径，然后重启虚拟设备。",
+      "drag-n-drop.error.invalid.filename": "文件名无效： ",
+      "error.drop.action": "部署文件时出错。",
+      "error.more.information": "有关详细信息，请参阅： ",
+      "info.drop.flash": "文件 %1 似乎是可刷入的压缩包。是否将其刷入虚拟设备？\n注意：此操作可能会损坏虚拟设备。",
+      "info.drop.flash.ask.title": "文件安装警告",
+      "info.drop.flash.error": "Genymotion 因未知原因未能刷入压缩包 %1。您可以查看虚拟设备的 logcat 文件，了解可能的原因。",
+      "info.drop.flash.result.title": "文件安装结果",
+      "info.drop.flash.success": "文件 %1 已成功刷入。请重启虚拟设备。",
+      "info.drop.uninstall": "部署此 APK 文件前必须卸载该应用的其他版本。此应用的所有数据都将丢失。是否继续？",
+      "info.drop.uninstall.title": "需要先卸载"
+    },
+    "EditShortcutPopup": {
+      "shortcut.popup.key.sequence": "按键序列：",
+      "shortcut.popup.warning.sequence.%1": "<b>“%1”</b> 已使用此按键序列",
+      "shortcuts.cancel.button": "取消",
+      "shortcuts.set.button": "设置"
+    },
+    "FolderSelector": {
+      "button.browse": "浏览",
+      "invalid.path": "此文件夹不存在",
+      "no.path": "请选择文件夹",
+      "valid.path": "此文件夹有效"
+    },
+    "FormatUtils": {
+      "%n.days.ago": "%n 天前",
+      "%n.hours": "%nh",
+      "%n.hours.ago": "%n 小时前",
+      "%n.minutes": "%nm",
+      "%n.minutes.ago": "%n 分钟前",
+      "%n.months.ago": "%n 个月前",
+      "%n.seconds": "%ns",
+      "%n.years.ago": "%n 年前",
+      "just.now": "刚刚",
+      "transfertRate.Kbps": "Kb/s",
+      "transfertRate.Mbps": "Mb/s"
+    },
+    "GamepadWidget": {
+      "gamepad.incompatible.device.%1": "此功能目前仅支持部分 <a href=\"%1\">Android 版本</a>",
+      "gamepad.list.placeholder": "连接游戏手柄即可开始！",
+      "gamepad.list.title.%n": "检测到 %n 个游戏手柄",
+      "gamepad.name.placeholder": "未连接游戏手柄",
+      "tooltip.wait.for.device": "虚拟设备尚未就绪。请等待设备启动完成后再使用此功能。"
+    },
+    "GmsaasAdbStrategy": {
+      "gmsaas.error.desc.%1.message.%2.details.%3.help.%4": "使用 gmsaas 将实例连接到 ADB 失败：<br/>\n        <br/>%2<br/>\n        <br/>代码：%1\n        <br/>详细信息：%3<br/>\n        <br/>%4\n        ",
+      "gmsaas.error.help.authenticate": "请确保 gmsaas 已使用正确的账号通过身份验证。",
+      "gmsaas.error.help.configure": "请在“Genymotion > 设置 > ADB”中检查 gmsaas 配置。",
+      "gmsaas.process.error": "由于 gmsaas 进程出错，无法将实例连接到 ADB。<br/><br/>\n        请在“Genymotion > 设置 > ADB”中检查 gmsaas 配置。"
+    },
+    "GpsWidget": {
+      "accuracy": "精度",
+      "altitude": "海拔",
+      "bearing": "方位角",
+      "gps.dialog.title": "打开 GPS 轨迹。",
+      "gps.filter": "GPX 或 KML 轨迹",
+      "latitude": "纬度",
+      "load.gpx.kml": "打开",
+      "longitude": "经度",
+      "no.network": "网络似乎无法正常工作",
+      "no.result.found.for.%1": "未找到与 <b>“%1”</b> 相关的结果",
+      "parsing.error": "解析 GPS 轨迹文件时出错",
+      "speed": "速度",
+      "track.path.label": "轨迹文件：",
+      "track.replay.section": "回放 GPS 轨迹",
+      "track.replay.speed": "回放速度：",
+      "track.start.label": "起点："
+    },
+    "HwProfileListController": {
+      "type.foldable-phone": "折叠屏手机",
+      "type.multi-screen": "多屏显示",
+      "type.phone": "手机",
+      "type.tablet": "平板电脑"
+    },
+    "HwProfileListModel": {
+      "details.cpu": "CPU：",
+      "details.disksize": "磁盘大小：",
+      "details.folded.resolution": "折叠后分辨率：",
+      "details.memory": "内存：",
+      "details.multiscreen.%1": "屏幕 %1：",
+      "details.source": "来源：",
+      "source.you": "您"
+    },
+    "IDWidget": {
+      "android-id.error": "Android ID 必须由 16 位十六进制数字组成",
+      "tooltip.android-id.randomize-btn": "随机生成 Android ID",
+      "tooltip.device-id.randomize-btn": "随机生成设备 ID / IMEI / MEID",
+      "widget.device-id.label.android-id": "Android ID",
+      "widget.device-id.label.device-id": "设备 ID / IMEI / MEID"
+    },
+    "InformationTab": {
+      "about.widget.adbserial": "ADB 序列号：",
+      "about.widget.emulatorversion": "模拟器版本：",
+      "about.widget.guestosversion": "Android 版本：",
+      "about.widget.product.%1.%2": "版权所有 %1 %2。<br/>保留所有权利。",
+      "about.widget.redisaddress": "数据总线地址：",
+      "aiagentskills.label": "AI 智能体技能",
+      "copy.tooltip": "复制到剪贴板",
+      "documentation.link": "文档",
+      "feedback.label": "反馈",
+      "software.emulation.enabled.hyperv.%1": "检测到 Hyper-V，VirtualBox 已切换到软件模拟 🐌。<a href=\"%1\">查看解决方法</a>。",
+      "support.link": "技术支持"
+    },
+    "IntFieldErrorLabel": {
+      "value.out.of.range.%1.%2": "值必须介于 %1 和 %2 之间"
+    },
+    "IntegrityChecker": {
+      "checking.integrity": "正在检查文件完整性"
+    },
+    "InternalAddDeviceWorker": {
+      "creating.device": "正在创建设备",
+      "creating.factory.backup": "正在创建出厂备份",
+      "setting.properties": "正在设置属性"
+    },
+    "InternalUpdateDeviceWorker": {
+      "backup.device": "正在备份设备",
+      "initialize.update.process": "正在初始化更新",
+      "removing.backup": "正在清理残留备份",
+      "replacing.system.disk": "正在更新系统磁盘",
+      "update.device.complete": "更新完成！",
+      "updating.osimage": "正在更新系统数据",
+      "waiting.for.update.slot": "正在等待当前更新完成"
+    },
+    "LicenseServerController": {
+      "license.server.not.accessible": "无法连接到许可证服务器"
+    },
+    "LicensedCheckbox": {
+      "feature.license.required.%1": "此功能需要付费许可证。<a href=\"%1\">点击此处购买</a>"
+    },
+    "LicensesTab": {
+      "copy": "复制",
+      "copy.full.license.to.clipboard": "将完整许可证复制到剪贴板"
+    },
+    "MediaInputsWidget": {
+      "inputs.mapping.title": "输入映射",
+      "media.sources.title": "媒体源"
+    },
+    "MediaList": {
+      "media.file.error": "不支持此媒体",
+      "media.files": "媒体文件",
+      "media.files.count.%n": "（找到 %n 个文件）",
+      "media.list.placeholder": "请点击下方按钮，然后将媒体文件复制到打开的文件夹中。",
+      "no.media.bound": "当前未绑定任何媒体",
+      "open.media.folder": "打开媒体文件夹",
+      "pause.all": "全部暂停",
+      "pause.all.tooltip": "暂停所有已绑定的媒体",
+      "play.all": "全部播放",
+      "play.all.tooltip": "播放所有已绑定的媒体"
+    },
+    "MicrophoneController": {
+      "audio.injection.not.supported.before.android.5": "Android 5.0 之前的版本不支持音频注入",
+      "audio.injection.not.supported.on.macos": "macOS 暂不支持从媒体文件注入音频"
+    },
+    "MicrophoneList": {
+      "audio.title": "音频",
+      "microphone.label": "麦克风："
+    },
+    "ModelRoleUtils": {
+      "formfactor.automotive": "车载设备",
+      "formfactor.phone": "手机",
+      "formfactor.tablet": "平板电脑",
+      "formfactor.tv": "电视",
+      "formfactor.watch": "手表",
+      "source.shared": "已共享",
+      "source.user": "用户"
+    },
+    "MotionSensorCalibrate": {
+      "calibrate.scene.view": "校准场景"
+    },
+    "MotionSensorPlaceholder": {
+      "feature.not.available": "已禁用 3D 场景预览，<br/>因为您的系统不支持 OpenGL 3.3。<br/><br/>传感器模拟功能仍可正常使用。"
+    },
+    "MotionSensorValues": {
+      "accelerometer.label": "加速度计（m/s²）：",
+      "gyroscope.label": "陀螺仪（rad/s）：",
+      "magnetometer.label": "磁力计（µT）："
+    },
+    "MotionSensorWidget": {
+      "%1.degree": "%1 °",
+      "bottom.position.tooltip": "底部",
+      "disabled.device.link": "已被设备联动功能禁用",
+      "feature.not.available": "此功能暂不可用，我们正在考虑开发。<br/>您的反馈有助于我们确定开发优先级。<br/><br/>您对这项功能感兴趣吗？",
+      "left.position.tooltip": "左侧",
+      "motion.sensor.device.rotation": "设备旋转：",
+      "motion.sensor.enable.window.rotation": "允许模拟器窗口旋转",
+      "motion.sensor.pitch": "俯仰角",
+      "motion.sensor.roll": "横滚角",
+      "motion.sensor.use.physical.device": "使用我的实体设备",
+      "motion.sensor.yaw": "偏航角",
+      "no": "否",
+      "record.save.gesture": "录制并保存自定义手势",
+      "right.position.tooltip": "右侧",
+      "tab.gestures": "手势",
+      "tab.values": "数值",
+      "thanks.feedback": "感谢您的反馈",
+      "top.position.tooltip": "顶部",
+      "yes": "是"
+    },
+    "NetworkProfileController": {
+      "mobile.profile.5g.label": "5G",
+      "mobile.profile.edge.label": "2G EDGE",
+      "mobile.profile.gprs.label": "2G GPRS",
+      "mobile.profile.gsm.label": "2G GSM",
+      "mobile.profile.hsdpa.label": "3G HSDPA",
+      "mobile.profile.lte-bad-dns.label": "4G（DNS 延迟高）",
+      "mobile.profile.lte-high-losses.label": "4G（丢包率高）",
+      "mobile.profile.lte.label": "4G LTE",
+      "mobile.profile.none.label": "不限速",
+      "mobile.profile.umts.label": "3G UMTS",
+      "network.status.no-data.label": "无数据连接",
+      "signal.strength.good.label": "良好",
+      "signal.strength.great.label": "极佳",
+      "signal.strength.moderate.label": "一般",
+      "signal.strength.none.label": "无",
+      "signal.strength.poor.label": "较差"
+    },
+    "NetworkWidget": {
+      "widget.network.mobile.data.label": "移动数据",
+      "widget.network.network.type.label": "网络类型：",
+      "widget.network.signal.strength.label": "信号强度：",
+      "widget.network.wifi.label": "Wi-Fi"
+    },
+    "NetworkWidgetLegacy": {
+      "widget.network.emulate.network.label": "模拟网络",
+      "widget.network.profile.label": "网络配置"
+    },
+    "OpenGappsAction": {
+      "tooltip.already-installed": "此虚拟设备已安装 Open GApps。",
+      "tooltip.install": "安装 Open GApps 以访问 Play 商店"
+    },
+    "OpenGappsController": {
+      "checking.file.integrity": "正在检查压缩包的完整性…",
+      "dialog.push.progress": "正在传输 Open GApps…"
+    },
+    "PanelBaseWidget": {
+      "adb.not.connected": "需要连接 ADB",
+      "feature.not.allowed": "使用此功能<br/>需要付费许可证",
+      "feature.not.available": "此功能暂不可用"
+    },
+    "PanelWidgetFooter": {
+      "feedback.label": "提供反馈",
+      "learn.more": "了解详情",
+      "tooltip.upgrade": "解锁全部功能",
+      "upgrade": "升级到 Pro 版"
+    },
+    "PasswordField": {
+      "passwordfield.password.hide": "隐藏密码",
+      "passwordfield.password.show": "显示密码"
+    },
+    "PhoneController": {
+      "phone.widget.default.message": "继续加油！"
+    },
+    "PixelPerfectAction": {
+      "toolbar.pixelperfect": "像素原尺寸显示"
+    },
+    "PlayTrack": {
+      "media.audio.format.not.supported": "音频缺失或不受支持"
+    },
+    "PlayerApp": {
+      "cancel": "取消",
+      "cant.find.ADB": "找不到 ADB 工具",
+      "cant.find.ADB.in.your.Genymotion.installation": "在 Genymotion 安装目录中找不到 ADB 工具。",
+      "cant.find.ADB.in.your.specify.SDK.path": "在指定的 Android SDK 位置找不到 ADB 工具。",
+      "cant.set.proc.number": "无法更改虚拟设备的 CPU 数量。",
+      "configured.adb.util.is.not.executable": "注意：ADB 工具不可执行。",
+      "continue": "继续",
+      "continue.anyway": "仍要继续",
+      "currently.configured.adb.is": "当前 ADB 工具的位置",
+      "device.update.is.mandatory": "必须更新虚拟设备才能继续。",
+      "device.update.popup.title": "虚拟设备有可用更新",
+      "device.updated.template.available": "此虚拟设备有新版本可用。",
+      "do.you.want.to.configure.ADB.now": "是否指定 Android SDK 的路径？",
+      "do.you.want.to.configure.it.now": "是否指定 Android SDK 的位置？",
+      "download": "下载",
+      "download.started.in.your.browser": "下载已开始。",
+      "error.check.virtual.device.from.hypervisor.%1": "要查找问题原因，请打开 %1 并检查虚拟设备的状态。",
+      "error.connection.lost": "与虚拟设备的连接已断开。",
+      "error.memory.not.supported.qemu": "此设备设置的内存大小超出了计算机支持的范围。请编辑设备并调整内存大小。",
+      "error.more.help": "有关详细信息，请参阅： ",
+      "error.more.information": "有关详细信息，请参阅： ",
+      "error.qemu.requires": "QEMU 需要 Hyper-V 才能运行，请参阅我们的常见问题解答： ",
+      "error.run.cant.configure.network.adapter": "无法为虚拟设备配置网络适配器。",
+      "error.run.check.following.points": "请检查以下各项： ",
+      "error.run.check.vbox.host.only.adapter.%1": "在 %1 中打开“文件 > 主机网络管理器”，确认已指定“仅主机”网络适配器。",
+      "error.run.check.virtual.device.configure.to.use.host.private.network.%1": "在 %1 中打开虚拟设备的“设置 > 网络”，确认第一个网络适配器的类型为“仅主机”。",
+      "error.run.no.such.device.%1": "在 %1 的列表中找不到指定的虚拟设备。",
+      "error.run.unable.to.run.virtual.device.from.hypervisor.%1": "%1 无法启动虚拟设备。",
+      "error.run.virtual.device": "无法启动虚拟设备。",
+      "error.run.virtual.device.hypervisor.incompatible.state": "虚拟设备的初始状态并非“已关机”。",
+      "error.run.virtual.incompatible.osimage.arch": "此虚拟设备与您的 CPU 架构不兼容，请创建新的虚拟设备。",
+      "error.run.virtual.no.ip.address": "虚拟设备未能获取 IP 地址。",
+      "error.skin.background": "读取皮肤文件时出错：背景图片无效。",
+      "error.skin.format": "读取皮肤文件时出错：蒙版或背景尺寸有误。",
+      "error.skin.loading.json": "在指定目录中找不到 JSON 皮肤文件。",
+      "error.skin.mask": "读取皮肤文件时出错：蒙版图片无效。",
+      "error.skin.reading.json": "读取皮肤文件时出错。",
+      "error.system.dangling.qemu.process": "另一个 QEMU 进程似乎正在使用相同的资源，请停止该进程后重试。",
+      "error.unknown.reason.no.ip.address.attributed.%1": "%1 的 DHCP 服务器无法为虚拟设备分配 IP 地址。",
+      "error.virtual.device.busy": "其他虚拟机监控程序正在使用 CPU 虚拟化技术。请停止该程序后重试。",
+      "fetching.latest.version...": "正在获取最新版本…",
+      "genymotion.soft.older": "您的虚拟设备版本比 Genymotion 版本更新。",
+      "it.looks.like.your.cpu.is.incompatible": "虚拟化技术（VT-X、SVM、AMD-V）可能不可用或已禁用。请检查 BIOS/UEFI 设置。<br/>如果虚拟化技术可用且已启用，请确认当前没有其他虚拟机监控程序（QEMU）在运行。",
+      "look.at.vdstart.faq.for.help": "如需帮助，请参阅这篇常见问题解答： ",
+      "mandatory.device.update.popup.title": "需要更新虚拟设备",
+      "mandatory.software.update.popup.title": "需要更新 Genymotion",
+      "no.internet.access": "无法访问互联网",
+      "preparing.device.update": "正在准备更新虚拟设备…",
+      "quit": "退出",
+      "restart.device": "请重启虚拟设备。",
+      "see.faq.bios.informations": "有关虚拟化技术的详细信息，请参阅这篇常见问题解答：   ",
+      "software.update.is.mandatory": "请下载并安装新版本以使用此虚拟设备。",
+      "software.update.is.optional": "建议下载并安装最新版本，以获取最新改进和修复。",
+      "software.update.popup.title": "Genymotion 有可用更新",
+      "some.functionalities.might.not.work.correctly.without.it": "Genymotion 的部分功能可能无法正常运行。",
+      "try.activate.it.and.recreate.virtual.device.to.use.multiple.processor": "请在 BIOS 中启用该选项并重新创建虚拟设备，以支持多处理器和虚拟化技术。",
+      "try.set.it.manualy.via.hypervisor.%1": "在 %1 中打开虚拟设备的“设置 > 系统 > 处理器”，将 CPU 数量强制设为 1。",
+      "unable.to.find.Genymotion.executable.to.make.you.set.the.Android.SDK.path": "找不到 Genymotion 可执行文件，无法指定 Android SDK 路径。",
+      "unable.to.launch.genymotion.settings.panel": "无法打开 Genymotion 控制面板",
+      "unsupported.android.version.popup.text": "此设备使用的 Android 版本已不再受支持。",
+      "unsupported.android.version.popup.title": "不支持的 Android 版本",
+      "update": "更新",
+      "virtual.device.incompatible": "此虚拟设备与您使用的 Genymotion 版本不兼容。",
+      "virtualization.technology.not.available.in.your.bios": "BIOS 中已禁用虚拟化技术。",
+      "virtualization.technology.not.available.in.your.cpu": "您的 CPU 不支持虚拟化技术，或 BIOS 中已禁用 VT-X/AMD-V/SVM 选项。",
+      "warning.cpu.count.force": "注意：虚拟设备的 CPU 数量已被强制设为 1。",
+      "warning.virtual.device.will.be.restarted": "注意：您需要重启虚拟设备",
+      "we.were.not.able.to.reduce.the.number.of.cpu.of.your.virtual.device": "无法减少虚拟设备的 CPU 数量。",
+      "you.must.modify.its.permissions.to.make.it.executable": "必须授予当前用户执行权限。",
+      "you.should.create.a.new.one.to.enjoy.the.new.features": "要使用新功能，请新建虚拟设备。",
+      "you.should.update.your.virtual.device.or.create.a.new.one.to.enjoy.the.new.features": "要使用新功能，请更新虚拟设备或创建新设备。",
+      "you.wont.be.able.to.use.multiple.processor": "将无法使用多处理器功能。",
+      "your.Genymotion.installation.might.be.broken": "您安装的 Genymotion 可能已损坏。"
+    },
+    "PlayerProgress": {
+      "abort": "中止",
+      "authenticating.cloud.platform": "正在验证身份…",
+      "cancel.opening": "正在关闭…",
+      "configuring.network.adapter": "正在配置网络适配器…",
+      "fetching.instance.access": "正在访问实例…",
+      "finishing.device.update": "正在完成设备更新…",
+      "initializing.device": "正在初始化虚拟设备…",
+      "licensed.features.check": "正在检查许可证…",
+      "resuming.snapshot": "正在还原虚拟设备…",
+      "saving.snapshot": "正在保存快照…",
+      "starting.device": "正在启动虚拟设备…",
+      "stopping.device": "正在停止虚拟设备…"
+    },
+    "PlayerUiController": {
+      "default.microphone.name": "默认麦克风",
+      "dialog.failed.archives": "无法更新以下压缩包：<br/><br/>%1",
+      "dummy.camera.name": "模拟摄像头",
+      "flash.succeed.title": "安装成功",
+      "port.blocked.%1.%2": "出站端口 %1 已被阻止。请在防火墙中放行该端口，否则无法使用%2。",
+      "restart.later": "稍后重启",
+      "restart.now": "立即重启",
+      "the.camera": "摄像头",
+      "the.microphone": "麦克风",
+      "watermark.free": "Genymotion 免费版",
+      "watermark.trial": "Genymotion 试用版"
+    },
+    "QEMUEngine": {
+      "install.error.%1.%2": "Genymotion Desktop 的安装可能已损坏，缺少可执行文件 %1。您可以从 %2 下载最新版本。"
+    },
+    "QObject": {
+      "Error": "错误",
+      "Info": "信息",
+      "OK": "确定",
+      "Warning": "注意",
+      "buy.online": "在线购买",
+      "feature.%1.not.allowed.by.license": "您的许可证不允许使用“%1”功能。",
+      "feature.%1.not.allowed.by.license.tooltip": "您的许可证不允许使用“%1”功能。点击图标查看详情。",
+      "feature.%1.not.available.for.free": "个人版不提供“%1”功能。",
+      "feature.%1.not.available.for.free.tooltip": "个人版不提供“%1”功能。点击图标查看详情。",
+      "feature.not.allowed.by.license": "您的许可证不允许使用此功能。",
+      "feature.not.allowed.by.license.tooltip": "您的许可证不允许使用此功能。点击图标查看详情。",
+      "feature.not.available.for.free": "个人版不提供此功能。",
+      "feature.not.available.for.free.tooltip": "个人版不提供此功能。点击图标查看详情。",
+      "you.can.support.us.here": "升级许可证即可支持 Genymotion 的开发并使用全部功能："
+    },
+    "SaveCloudDeviceWorker": {
+      "create.hwprofile.authentication.failed": "创建硬件配置时身份验证失败",
+      "create.hwprofile.failed": "无法创建硬件配置",
+      "create.hwprofile.invalid.request": "创建硬件配置时请求无效",
+      "create.hwprofile.network.failed": "创建硬件配置时网络连接异常",
+      "create.hwprofile.not.allowed": "无权创建硬件配置",
+      "create.recipe.authentication.failed": "创建设备模板时身份验证失败",
+      "create.recipe.failed": "无法创建设备模板",
+      "create.recipe.invalid.request": "创建设备模板时请求无效",
+      "create.recipe.network.failed": "创建设备模板时网络连接异常",
+      "create.recipe.not.allowed": "无权创建设备模板",
+      "recipe.must.not.be.saving": "正在保存此设备模板。此操作可能需要几分钟，请稍后重试。",
+      "recipe.not.supported.form.factor": "硬件配置中的设备形态与所选 Android 镜像不匹配",
+      "update.hwprofile.authentication.failed": "更新硬件配置时身份验证失败",
+      "update.hwprofile.failed": "无法更新硬件配置",
+      "update.hwprofile.invalid.request": "更新硬件配置时请求无效",
+      "update.hwprofile.network.failed": "更新硬件配置时网络连接异常",
+      "update.hwprofile.not.allowed": "无权更新硬件配置",
+      "update.hwprofile.not.found": "找不到硬件配置",
+      "update.recipe.authentication.failed": "更新设备模板时身份验证失败",
+      "update.recipe.failed": "无法更新设备模板",
+      "update.recipe.invalid.request": "更新设备模板时请求无效",
+      "update.recipe.network.failed": "更新设备模板时网络连接异常",
+      "update.recipe.not.allowed": "无权更新设备模板",
+      "update.recipe.not.found": "未找到设备模板"
+    },
+    "SettingsWidget": {
+      "device.link.tab.title": "设备联动",
+      "information.tab.title": "信息",
+      "licenses.tab.title": "许可证",
+      "shortcuts.tab.title": "快捷键",
+      "toolbar.tab.title": "工具栏"
+    },
+    "ShortcutsTab": {
+      "no.shortcut.set": "未设置快捷键",
+      "shortcut.change.tooltip": "更改快捷键",
+      "shortcut.reset.tooltip": "重置快捷键"
+    },
+    "StyledPopup": {
+      "tooltip.close": "关闭"
+    },
+    "ToolbarTab": {
+      "toolbar.description.check": "选中的小组件将显示在工具栏中。",
+      "toolbar.description.order": "您还可以调整所选小组件的顺序。",
+      "toolbar.reset": "重置工具栏中显示的小组件及其排列顺序"
+    },
+    "WebPlayerApp": {
+      "cloud.instance.%1.still.running": "云实例“<b>%1</b>”仍在运行。在您停止虚拟设备之前，系统将持续计费。<br/><br/>您可以在 Genymotion 中停止和保存设备。",
+      "cloud.instance.%1.stopped": "云实例“<b>%1</b>”已停止。",
+      "cloud.instance.%1.unavailable": "与云实例“<b>%1</b>”的连接已断开。<br/>\n        该实例可能已重启或停止。是否关闭应用？",
+      "error.authentication.failed": "身份验证失败，请先登录 Genymotion。",
+      "error.instance.not.found": "找不到云实例。",
+      "error.network.failed": "网络不可用。",
+      "player.close": "关闭",
+      "player.keep.running": "继续运行",
+      "player.open.genymotion": "打开 Genymotion",
+      "player.wait": "等待"
+    },
+    "WidgetBattery": {
+      "battery.widget.activation.title": "启用电池模拟",
+      "battery.widget.charge.level.title": "电量",
+      "battery.widget.charge.state.charging": "充电中",
+      "battery.widget.charge.state.not-charging": "放电中",
+      "battery.widget.charge.state.title": "充电状态"
+    },
+    "WidgetDiskIO": {
+      "diskio.widget.activation.title": "启用磁盘 I/O 模拟",
+      "widget.diskio.byterate": "读取速度上限： ",
+      "widget.diskio.clear.cache": "清除",
+      "widget.diskio.custom.tooltip": "仅当计算机的读取速度能超过此上限时，限速才会生效。",
+      "widget.diskio.disk.cache": "磁盘缓存",
+      "widget.diskio.disk.cache.cleared": "已清除磁盘缓存",
+      "widget.diskio.diskio-byterate": "磁盘性能配置",
+      "widget.diskio.no.throttling": "保持原有磁盘性能",
+      "widget.diskio.rate.%1.per.second": "%1/s",
+      "widget.diskio.status.custom": "自定义",
+      "widget.diskio.status.high-end-device": "高端设备",
+      "widget.diskio.status.low-end-device": "低端设备",
+      "widget.diskio.status.mid-range-device": "中端设备",
+      "widget.diskio.status.no-throttling": "不限速",
+      "widget.diskio.unit": "MiB/s"
+    },
+    "WidgetGps": {
+      "error.no.parser": "无法读取此文件。请使用 GPX 或 KML 文件。",
+      "file.not.found.at.path.%1": "无法加载文件 %1\n\n找不到文件。",
+      "gps.widget.activation.title": "启用 GPS 模拟",
+      "invalid.time.error": "检测到无效时间。",
+      "invalid.waypoint.error": "检测到无效航点。",
+      "no.error": "无错误",
+      "no.track.found.error": "此文件中没有轨迹。",
+      "not.a.supported.file.error": "不支持此文件。",
+      "parsing.error.%1": "解析时出错：%1。",
+      "unsupported.ext.version.error": "不支持此文件使用的扩展版本。",
+      "unsupported.gpx.version.error": "不支持此文件使用的 GPX 版本。",
+      "unsupported.kml.version.error": "不支持此文件使用的 KML 版本。"
+    },
+    "WidgetOpenGapps": {
+      "Close": "关闭",
+      "opengapps.widget.cancel": "取消",
+      "opengapps.widget.disclaimer": "对于您在虚拟设备中下载、安装和使用 Google Play 服务所产生的任何后果，GENYMOBILE SAS 概不承担责任。您须自行对使用该服务的行为负责，并承担由此产生的全部责任。<br/><br/>\n\n此外，对于 Open GApps 软件包与任何版本 Genymotion 的兼容性，GENYMOBILE SAS 不作任何明示或默示的保证，包括但不限于对适销性或特定用途适用性的默示保证。<br/><br/>\n\n在任何情况下，GENYMOBILE SAS 及其关联公司，或其各自的高级管理人员、董事、员工或代理人，均不对您下载或使用 Google Play 服务的行为承担任何责任，且您免除 GENYMOBILE SAS 与此相关的一切责任。对于因您使用或下载 Google Play 服务而产生的任何索赔或费用，您同意为 GENYMOBILE SAS 提供抗辩、给予赔偿并使其免受损害。",
+      "opengapps.widget.disclaimer.title": "免责声明",
+      "opengapps.widget.failed.title": "安装 GApps 失败",
+      "opengapps.widget.info": "即将在您的虚拟设备上安装 Open GApps。",
+      "opengapps.widget.info.installed": "此虚拟设备已安装 Open GApps。",
+      "opengapps.widget.install": "安装 GApps",
+      "opengapps.widget.installed.title": "已安装 Open GApps",
+      "opengapps.widget.restart": "重启设备",
+      "opengapps.widget.restart.later": "稍后重启",
+      "opengapps.widget.retry": "重试",
+      "opengapps.widget.success": "恭喜！<br/>已在虚拟设备上成功安装 Open GApps。<br/>请重启虚拟设备以完成安装。",
+      "opengapps.widget.success.title": "Open GApps 安装成功",
+      "opengapps.widget.website.%1": "访问 <a href=\"%1\">opengapps.org</a>"
+    },
+    "WidgetPhone": {
+      "call": "模拟来电",
+      "caller.id": "来电号码",
+      "message": "短信",
+      "please.enter.the.message": "请输入短信内容",
+      "please.enter.the.number": "请输入电话号码",
+      "send.SMS": "发送短信"
+    },
+    "WidgetScreencast": {
+      "label.browse": "浏览文件",
+      "label.screenshot": "截屏",
+      "label.video": "录屏",
+      "multiscreen.screenshot.warning": "仅部分支持多屏模式：只会捕获主屏幕的画面",
+      "screencast.error.browse.path": "无法打开目标文件夹",
+      "screencast.screenshot.error": "无法创建截屏文件。请确认您有目标文件夹的写入权限。",
+      "screencast.video.error": "无法创建录屏文件。请确认您有目标文件夹的写入权限。"
+    },
+    "WidgetTitles": {
+      "ambient.sensors.widget.title": "环境传感器",
+      "android.controls.widget.title": "Android 控制",
+      "baseband.widget.title": "基带",
+      "battery.widget.title": "电池",
+      "biometrics.widget.title": "生物识别",
+      "developer.widget.title": "高级开发者工具",
+      "diskio.widget.title": "磁盘 I/O",
+      "gamepad.controls.widget.title": "游戏手柄",
+      "gps.widget.title": "GPS",
+      "id.widget.title": "标识符",
+      "media.inputs.widget.title": "媒体注入",
+      "motion.sensors.widget.title": "运动传感器",
+      "network.widget.title": "网络",
+      "opengapps.widget.title": "Open GApps",
+      "phone.widget.title": "电话",
+      "screencast.widget.title": "屏幕捕获",
+      "settings.widget.title": "设置"
+    },
+    "WindowManagementWidget": {
+      "tooltip.exit": "退出",
+      "tooltip.maximize": "最大化",
+      "tooltip.minimize": "最小化"
+    },
+    "contact": {
+      "contact.support.%1": "请访问 <a href=\"%1\">Genymotion 帮助中心</a>。"
+    },
+    "opengl": {
+      "gl.error.title": "OpenGL 配置问题",
+      "gl.not.found": "您的显卡似乎不兼容。Genymotion 需要支持 3D 加速的显卡，以及兼容 OpenGL 的最新显卡驱动程序。",
+      "gl.too.old": "您的显卡支持的 OpenGL 版本过低。Genymotion 至少需要 OpenGL 2.0。建议更新显卡驱动程序。"
+    },
+    "vbox": {
+      "error.hostonly.deletion.%1.%2": "删除网络接口 %1 时出错。请检查 VirtualBox 配置，您可能需要手动删除该网络接口（参见 %2）。",
+      "hostonly.config.error.%1": "配置 VirtualBox 仅主机网络接口“%1”时出错。",
+      "hostonly.creation.error": "尝试创建 VirtualBox 仅主机网络接口时出错。",
+      "not.installed.error.%1": "Genymotion 已配置为使用 VirtualBox，但尚未安装 VirtualBox。<br><br>建议切换到默认的虚拟机监控程序 QEMU。请在命令行中运行“gmtool config set hypervisor qemu”，然后重启 Genymotion。<br><br>如需继续使用 VirtualBox，请从<a href=\"%1\">这里</a>下载并安装推荐版本。",
+      "too.old.version.%1.%2": "Genymotion 不支持 VirtualBox %1。<br><br>建议切换到默认的虚拟机监控程序 QEMU。请在命令行中运行“gmtool config set hypervisor qemu”，然后重启 Genymotion。<br><br>如需继续使用 VirtualBox，请卸载当前版本，再从<a href=\"%2\">这里</a>下载并安装推荐版本。",
+      "too.recent.version.%1.%2.%3": "Genymotion 与 VirtualBox %1 及更高版本不兼容（当前版本为 %2）。<br><br>建议切换到默认的虚拟机监控程序 QEMU。请在命令行中运行“gmtool config set hypervisor qemu”，然后重启 Genymotion。<br><br>如需继续使用 VirtualBox，请卸载当前版本，再从<a href=\"%3\">这里</a>下载并安装推荐版本。",
+      "unsupported.version.%1.%2": "Genymotion 与 VirtualBox %1 不兼容。<br><br>建议切换到默认的虚拟机监控程序 QEMU。请在命令行中运行“gmtool config set hypervisor qemu”，然后重启 Genymotion。<br><br>如需继续使用 VirtualBox，请卸载当前版本，再从<a href=\"%2\">这里</a>下载并安装推荐版本。"
+    },
+    "vmengine": {
+      "compatibility.title": "兼容性问题",
+      "config.title": "配置虚拟化引擎失败",
+      "install.title": "加载虚拟化引擎失败"
+    }
+  }
+}
